@@ -1,0 +1,269 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]: A
+        - generic [ref=e6]:
+          - strong [ref=e7]: Auto Social Studio
+          - text: 企业内容发布台
+      - navigation "主导航" [ref=e8]:
+        - button "⌂ 今日工作台" [ref=e9] [cursor=pointer]:
+          - generic [ref=e10]: ⌂
+          - generic [ref=e11]: 今日工作台
+        - button "▦ 产品素材库" [ref=e12] [cursor=pointer]:
+          - generic [ref=e13]: ▦
+          - generic [ref=e14]: 产品素材库
+        - button "▤ 内容库" [ref=e15] [cursor=pointer]:
+          - generic [ref=e16]: ▤
+          - generic [ref=e17]: 内容库
+        - button "✦ AI生成中心" [ref=e18] [cursor=pointer]:
+          - generic [ref=e19]: ✦
+          - generic [ref=e20]: AI生成中心
+        - button "✓ 审核队列 1" [ref=e21] [cursor=pointer]:
+          - generic [ref=e22]: ✓
+          - generic [ref=e23]: 审核队列
+          - emphasis [ref=e24]: "1"
+        - button "↗ 发布中心" [ref=e25] [cursor=pointer]:
+          - generic [ref=e26]: ↗
+          - generic [ref=e27]: 发布中心
+        - button "⌁ 数据看板" [ref=e28] [cursor=pointer]:
+          - generic [ref=e29]: ⌁
+          - generic [ref=e30]: 数据看板
+        - button "⚙ 系统设置" [ref=e31] [cursor=pointer]:
+          - generic [ref=e32]: ⚙
+          - generic [ref=e33]: 系统设置
+      - generic [ref=e34]:
+        - heading "套餐与用量" [level=3] [ref=e35]
+        - generic [ref=e37]:
+          - generic [ref=e38]: AI生成点数
+          - generic [ref=e39]: 12,450 / 30,000
+        - generic [ref=e43]:
+          - generic [ref=e44]: 本月发布数
+          - generic [ref=e45]: 320 / 1,000
+        - generic [ref=e49]:
+          - generic [ref=e50]: 存储空间
+          - generic [ref=e51]: 238 / 1,024 GB
+        - button "查看详情" [ref=e54] [cursor=pointer]
+    - main [ref=e55]:
+      - generic [ref=e56]:
+        - combobox "选择团队" [ref=e59]:
+          - option "品牌运营部" [selected]
+        - generic [ref=e60]:
+          - button "🔔 12" [ref=e61] [cursor=pointer]:
+            - text: 🔔
+            - generic [ref=e62]: "12"
+          - button "?" [ref=e63] [cursor=pointer]
+          - button "⚙" [ref=e64] [cursor=pointer]
+          - generic [ref=e65]:
+            - generic [ref=e66]: 张
+            - generic [ref=e67]:
+              - strong [ref=e68]: 张晓宁
+              - generic [ref=e69]: 运营专员
+      - generic [ref=e70]:
+        - generic [ref=e71]:
+          - generic [ref=e72]:
+            - heading "今日工作台" [level=1] [ref=e73]
+            - paragraph [ref=e74]: 从产品选择到内容生成、审核发布的全流程工作台
+          - generic [ref=e75]:
+            - textbox [ref=e76]: 2026-05-01
+            - button "自定义工作台" [ref=e77] [cursor=pointer]
+        - generic [ref=e78]:
+          - generic [ref=e79]: 内容生产流程
+          - generic [ref=e80]:
+            - generic [ref=e81]: "1"
+            - strong [ref=e82]: 选择产品
+            - generic [ref=e83]: 从产品库选择推广产品
+          - generic [ref=e85]:
+            - generic [ref=e86]: "2"
+            - strong [ref=e87]: AI生成
+            - generic [ref=e88]: 生成多平台内容素材
+          - generic [ref=e90]:
+            - generic [ref=e91]: "3"
+            - strong [ref=e92]: 审核确认
+            - generic [ref=e93]: 审核内容并确认发布
+          - generic [ref=e95]:
+            - generic [ref=e96]: "4"
+            - strong [ref=e97]: 半自动发布
+            - generic [ref=e98]: 选择渠道并定时发布
+        - generic [ref=e99]:
+          - generic [ref=e100]:
+            - generic [ref=e101]:
+              - heading "产品素材库" [level=2] [ref=e102]
+              - button "全部产品" [ref=e103] [cursor=pointer]
+            - generic [ref=e104]:
+              - combobox [ref=e105]:
+                - option "全部分类" [selected]
+                - option "护肤品"
+                - option "个护电器"
+                - option "箱包"
+              - searchbox "搜索产品名称" [ref=e106]
+            - generic [ref=e107]:
+              - button "舒缓修护精华液 舒缓修护精华液 护肤品 · 更新于 2026-05-20 在售" [ref=e108] [cursor=pointer]:
+                - img "舒缓修护精华液" [ref=e109]
+                - generic [ref=e110]:
+                  - strong [ref=e111]: 舒缓修护精华液
+                  - generic [ref=e112]: 护肤品 · 更新于 2026-05-20
+                - emphasis [ref=e113]: 在售
+              - button "清透防晒霜 SPF50+ 清透防晒霜 SPF50+ 护肤品 · 更新于 2026-05-20 在售" [ref=e114] [cursor=pointer]:
+                - img "清透防晒霜 SPF50+" [ref=e115]
+                - generic [ref=e116]:
+                  - strong [ref=e117]: 清透防晒霜 SPF50+
+                  - generic [ref=e118]: 护肤品 · 更新于 2026-05-20
+                - emphasis [ref=e119]: 在售
+              - button "智能电动牙刷 Pro 智能电动牙刷 Pro 个护电器 · 更新于 2026-05-20 在售" [ref=e120] [cursor=pointer]:
+                - img "智能电动牙刷 Pro" [ref=e121]
+                - generic [ref=e122]:
+                  - strong [ref=e123]: 智能电动牙刷 Pro
+                  - generic [ref=e124]: 个护电器 · 更新于 2026-05-20
+                - emphasis [ref=e125]: 在售
+              - button "轻奢通勤托特包 轻奢通勤托特包 箱包 · 更新于 2026-05-20 下架" [ref=e126] [cursor=pointer]:
+                - img "轻奢通勤托特包" [ref=e127]
+                - generic [ref=e128]:
+                  - strong [ref=e129]: 轻奢通勤托特包
+                  - generic [ref=e130]: 箱包 · 更新于 2026-05-20
+                - emphasis [ref=e131]: 下架
+            - button "＋ 新增产品" [ref=e132] [cursor=pointer]
+          - generic [ref=e133]:
+            - generic [ref=e134]:
+              - heading "AI生成中心" [level=2] [ref=e135]
+              - button "生成记录" [ref=e136] [cursor=pointer]
+            - generic [ref=e138]:
+              - generic [ref=e139]:
+                - text: 已选产品：
+                - strong [ref=e140]: 舒缓修护精华液
+                - button "更换产品" [ref=e141] [cursor=pointer]
+              - generic [ref=e142]:
+                - generic [ref=e143]: 选择平台（可多选）
+                - generic [ref=e144]:
+                  - generic [ref=e145]:
+                    - checkbox "小红书" [checked] [ref=e146]
+                    - text: 小红书
+                  - generic [ref=e147]:
+                    - checkbox "抖音" [checked] [ref=e148]
+                    - text: 抖音
+                  - generic [ref=e149]:
+                    - checkbox "快手" [checked] [ref=e150]
+                    - text: 快手
+                  - generic [ref=e151]:
+                    - checkbox "视频号" [checked] [ref=e152]
+                    - text: 视频号
+              - generic [ref=e153]:
+                - generic [ref=e154]: 内容类型
+                - generic [ref=e155]:
+                  - generic [ref=e156]:
+                    - checkbox "图文笔记" [checked] [ref=e157]
+                    - text: 图文笔记
+                  - generic [ref=e158]:
+                    - checkbox "短视频脚本" [checked] [ref=e159]
+                    - text: 短视频脚本
+                  - generic [ref=e160]:
+                    - checkbox "直播脚本" [ref=e161]
+                    - text: 直播脚本
+              - button "开始 AI 生成" [ref=e162] [cursor=pointer]
+              - generic [ref=e163]: 默认优先 DeepSeek，图片使用系统设置中的 ChatGPT Image 2 / GPT Image 模型。
+          - generic [ref=e164]:
+            - generic [ref=e165]:
+              - heading "多平台预览" [level=2] [ref=e166]
+              - generic [ref=e167]:
+                - text: 版本
+                - combobox [ref=e168]:
+                  - option "最新" [selected]
+            - button "小红书" [ref=e170] [cursor=pointer]
+            - generic [ref=e171]:
+              - generic [ref=e172]:
+                - img "封面预览" [ref=e174]
+                - heading "换季脸不稳定？这瓶精华让我安心很多" [level=3] [ref=e175]
+                - paragraph [ref=e176]: 最近换季脸颊容易泛红，我更喜欢这种轻薄、不黏腻的修护精华。早上上妆前用也不会搓泥，晚上叠加面霜，第二天皮肤状态更稳。适合想做日常屏障护理的人，先小范围试用更稳妥。
+                - generic [ref=e177]:
+                  - generic [ref=e178]: "#敏感肌护理"
+                  - generic [ref=e179]: "#换季护肤"
+                  - generic [ref=e180]: "#通勤护肤"
+                  - generic [ref=e181]: "#精华液推荐"
+              - generic [ref=e182]:
+                - generic [ref=e183]: 风险：低
+                - generic [ref=e184]: 标题
+                - textbox [ref=e185]: 换季脸不稳定？这瓶精华让我安心很多
+                - generic [ref=e186]: 正文
+                - textbox [ref=e187]: 最近换季脸颊容易泛红，我更喜欢这种轻薄、不黏腻的修护精华。早上上妆前用也不会搓泥，晚上叠加面霜，第二天皮肤状态更稳。适合想做日常屏障护理的人，先小范围试用更稳妥。
+                - generic [ref=e188]: 话题
+                - textbox [ref=e189]: 敏感肌护理，换季护肤，通勤护肤，精华液推荐
+                - generic [ref=e190]:
+                  - button "保存草稿" [ref=e191] [cursor=pointer]
+                  - button "提交审核" [ref=e192] [cursor=pointer]
+        - generic [ref=e193]:
+          - generic [ref=e194]:
+            - generic [ref=e195]:
+              - heading "审核队列" [level=2] [ref=e196]
+              - button "查看全部" [ref=e197] [cursor=pointer]
+            - table [ref=e199]:
+              - rowgroup [ref=e200]:
+                - row "内容标题 来源平台 提交人 优先级" [ref=e201]:
+                  - columnheader "内容标题" [ref=e202]
+                  - columnheader "来源平台" [ref=e203]
+                  - columnheader "提交人" [ref=e204]
+                  - columnheader "优先级" [ref=e205]
+              - rowgroup [ref=e206]:
+                - row "换季脸不稳定？这瓶精华让我安心很多 小红书 张晓宁 高" [ref=e207]:
+                  - cell "换季脸不稳定？这瓶精华让我安心很多" [ref=e208]
+                  - cell "小红书" [ref=e209]:
+                    - generic [ref=e210]: 小红书
+                  - cell "张晓宁" [ref=e211]
+                  - cell "高" [ref=e212]:
+                    - generic [ref=e213]: 高
+          - generic [ref=e214]:
+            - generic [ref=e215]:
+              - heading "发布任务状态" [level=2] [ref=e216]
+              - button "查看全部" [ref=e217] [cursor=pointer]
+            - table [ref=e219]:
+              - rowgroup [ref=e220]:
+                - row "任务名称 平台 状态 进度" [ref=e221]:
+                  - columnheader "任务名称" [ref=e222]
+                  - columnheader "平台" [ref=e223]
+                  - columnheader "状态" [ref=e224]
+                  - columnheader "进度" [ref=e225]
+              - rowgroup [ref=e226]:
+                - row "舒缓修护精华液推广 小红书 等待登录" [ref=e227]:
+                  - cell "舒缓修护精华液推广" [ref=e228]
+                  - cell "小红书" [ref=e229]:
+                    - generic [ref=e230]: 小红书
+                  - cell "等待登录" [ref=e231]:
+                    - generic [ref=e232]: 等待登录
+                  - cell [ref=e233]
+                - row "舒缓修护精华液种草 抖音 已发布" [ref=e236]:
+                  - cell "舒缓修护精华液种草" [ref=e237]
+                  - cell "抖音" [ref=e238]:
+                    - generic [ref=e239]: 抖音
+                  - cell "已发布" [ref=e240]:
+                    - generic [ref=e241]: 已发布
+                  - cell [ref=e242]
+          - generic [ref=e245]:
+            - generic [ref=e246]:
+              - heading "数据看板（今日）" [level=2] [ref=e247]
+              - button "进入数据看板" [ref=e248] [cursor=pointer]
+            - generic [ref=e249]:
+              - generic [ref=e250]:
+                - generic [ref=e251]:
+                  - text: 曝光量
+                  - strong [ref=e252]: 128,560
+                  - text: +14.6%
+                - generic [ref=e253]:
+                  - text: 互动量
+                  - strong [ref=e254]: 5,842
+                  - text: +8.3%
+                - generic [ref=e255]:
+                  - text: 点击量
+                  - strong [ref=e256]: 2,316
+                  - text: +12.1%
+                - generic [ref=e257]:
+                  - text: 转化率
+                  - strong [ref=e258]: 2.68%
+                  - text: +0.35%
+              - img "数据趋势" [ref=e259]:
+                - generic [ref=e262]: "00"
+                - generic [ref=e263]: "04"
+                - generic [ref=e264]: "08"
+                - generic [ref=e265]: "12"
+                - generic [ref=e266]: "16"
+                - generic [ref=e267]: "20"
+                - generic [ref=e268]: "24"
+  - status

@@ -1,0 +1,1837 @@
+{
+  "meta": {
+    "appName": "Auto Social Studio",
+    "stage": "第 5 阶段：产品化和企业可用",
+    "createdAt": "2026-05-01T01:00:00.000Z",
+    "updatedAt": "2026-05-04T16:43:22.851Z"
+  },
+  "session": {
+    "activeUserId": "user_ops_1",
+    "activeTeamId": "team_brand"
+  },
+  "teams": [
+    {
+      "id": "team_brand",
+      "name": "品牌运营部",
+      "plan": "企业版",
+      "monthlyAiCredits": 30000,
+      "usedAiCredits": 12450,
+      "publishQuota": 1000,
+      "usedPublishQuota": 320,
+      "storageQuotaGb": 1024,
+      "usedStorageGb": 238
+    }
+  ],
+  "users": [
+    {
+      "id": "user_ops_1",
+      "name": "张晓安",
+      "role": "运营专员",
+      "permissions": [
+        "create_content",
+        "submit_review",
+        "create_publish_task"
+      ]
+    },
+    {
+      "id": "user_review_1",
+      "name": "李思雨",
+      "role": "审核主管",
+      "permissions": [
+        "review_content",
+        "approve_publish"
+      ]
+    },
+    {
+      "id": "user_admin_1",
+      "name": "王子墨",
+      "role": "管理员",
+      "permissions": [
+        "manage_settings",
+        "manage_team",
+        "view_dashboard"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_mor7hh3f_u45645",
+      "name": "风衣1号",
+      "category": "风衣",
+      "description": "风衣1号",
+      "sellingPoints": [
+        "防水"
+      ],
+      "targetAudience": "通勤族",
+      "price": "999",
+      "brandId": "brand_lumi",
+      "status": "在售",
+      "coverScore": 80,
+      "createdAt": "2026-05-04T12:59:05.547Z"
+    },
+    {
+      "id": "prod_moqmmajk_78n53w",
+      "name": "斯凯奇风衣",
+      "category": "风衣",
+      "description": "防风风衣",
+      "sellingPoints": [
+        "防风"
+      ],
+      "targetAudience": "通勤族",
+      "price": "888",
+      "brandId": "brand_lumi",
+      "status": "在售",
+      "coverScore": 80,
+      "createdAt": "2026-05-04T03:14:58.400Z"
+    }
+  ],
+  "assets": [
+    {
+      "id": "asset_mor7hh3f_ddxus5",
+      "productId": "prod_mor7hh3f_u45645",
+      "type": "image",
+      "fileUrl": "/local-assets/prod_mor7hh3f_u45645/asset_mor7hh3f_ddxus5/b6c0e3fbad8f276d2d88a86b3890292d.jpg",
+      "displayName": "b6c0e3fbad8f276d2d88a86b3890292d.jpg",
+      "tags": [
+        "本地上传",
+        "风衣"
+      ],
+      "note": "",
+      "status": "本地素材",
+      "score": 88,
+      "folderPath": "data\\assets\\prod_mor7hh3f_u45645\\asset_mor7hh3f_ddxus5",
+      "originalFileName": "b6c0e3fbad8f276d2d88a86b3890292d.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 119084,
+      "createdAt": "2026-05-04T12:59:05.549Z"
+    },
+    {
+      "id": "asset_moqmmaju_46a7yp",
+      "productId": "prod_moqmmajk_78n53w",
+      "type": "image",
+      "fileUrl": "/local-assets/prod_moqmmajk_78n53w/asset_moqmmaju_46a7yp/a7a2b57079a3228aa78425e7801a2e92.jpg",
+      "tags": [
+        "本地上传",
+        "风衣"
+      ],
+      "status": "本地素材",
+      "score": 88,
+      "folderPath": "data\\assets\\prod_moqmmajk_78n53w\\asset_moqmmaju_46a7yp",
+      "originalFileName": "a7a2b57079a3228aa78425e7801a2e92.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 75354,
+      "createdAt": "2026-05-04T03:14:58.411Z"
+    }
+  ],
+  "brands": [
+    {
+      "id": "brand_lumi",
+      "name": "LumiCare",
+      "voice": "专业、温和、真实体验，不夸大承诺，强调使用场景和成分安全感。",
+      "forbiddenWords": [
+        "最好",
+        "第一",
+        "永久",
+        "治疗",
+        "根治",
+        "零风险"
+      ],
+      "defaultTags": [
+        "护肤",
+        "敏感肌",
+        "通勤好物",
+        "真实测评"
+      ],
+      "reviewRules": [
+        "避免医疗功效暗示",
+        "必须保留人工审核",
+        "产品外观不得被 AI 改变"
+      ]
+    },
+    {
+      "id": "brand_daily",
+      "name": "DailyMate",
+      "voice": "清晰、实用、接地气，强调性价比和真实使用感。",
+      "forbiddenWords": [
+        "全网最低",
+        "绝对",
+        "永久",
+        "保证"
+      ],
+      "defaultTags": [
+        "通勤",
+        "实用好物",
+        "性价比"
+      ],
+      "reviewRules": [
+        "价格话术需要人工确认",
+        "不得使用绝对化承诺"
+      ]
+    }
+  ],
+  "contentLibrary": {
+    "forbiddenWords": [
+      "最好",
+      "第一",
+      "永久",
+      "治疗",
+      "根治",
+      "全网最低",
+      "绝对有效"
+    ],
+    "brandVoice": "真实、清楚、少夸张。先说使用场景，再说卖点，最后给出行动建议。",
+    "reusableAngles": [
+      "换季护理",
+      "通勤效率",
+      "送礼场景",
+      "避坑测评",
+      "办公室常备"
+    ],
+    "promptSettings": {
+      "basePrompt": "请基于产品信息、品牌语气、平台用户画像、客户补充提示词，生成适合发布前审核的图文内容。",
+      "titlePrompt": "标题要明确平台风格，避免夸大和绝对化表达。",
+      "bodyPrompt": "正文先给场景，再给产品卖点，最后给真实建议或行动引导。",
+      "imagePrompt": "图片应保持产品主体真实，优化背景、构图、光影和中文排版，不改动产品外观。",
+      "compliancePrompt": "严格避免医疗功效、绝对化承诺、虚假低价和无法验证的结果暗示。",
+      "customerPrompt": ""
+    },
+    "historicalHits": [
+      {
+        "title": "夏日防晒必备：清透不油腻的秘密",
+        "platform": "小红书",
+        "saves": 430,
+        "reason": "场景明确，标题有结果感"
+      },
+      {
+        "title": "这款精华让我换季护肤稳了很多",
+        "platform": "抖音",
+        "saves": 318,
+        "reason": "开头直接，口播节奏强"
+      }
+    ]
+  },
+  "platformProfiles": [
+    {
+      "id": "profile_xhs",
+      "platform": "xiaohongshu",
+      "name": "小红书",
+      "icon": "小",
+      "avatarStyle": "rose",
+      "audienceProfile": "女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。",
+      "customerPrompt": "强调真实使用体验、图片质感和使用前后场景，不要像硬广。",
+      "contentStyle": "种草笔记、清单、测评、场景化标题。",
+      "titleRules": "疑问句、强共鸣、生活场景，控制夸张词。",
+      "tagRules": "品类词 + 人群词 + 场景词。",
+      "forbiddenRules": "避免医疗功效、绝对化承诺和虚假价格。",
+      "promotionAdvice": "保留真实试用感，图片要清爽，正文分段短。"
+    },
+    {
+      "id": "profile_douyin",
+      "platform": "douyin",
+      "name": "抖音",
+      "icon": "抖",
+      "avatarStyle": "blue",
+      "audienceProfile": "刷短视频的泛兴趣用户，停留时间短，容易被强开头和明确结果吸引。",
+      "customerPrompt": "前三秒要有钩子，适合做口播和短视频脚本。",
+      "contentStyle": "短视频标题、口播脚本、分镜脚本。",
+      "titleRules": "开头 3 秒有钩子，标题直接给结果。",
+      "tagRules": "热点词 + 品类词 + 转化词。",
+      "forbiddenRules": "避免诱导性夸张和无法验证的效果承诺。",
+      "promotionAdvice": "强调问题、解决方案、对比和动作指令。"
+    },
+    {
+      "id": "profile_kuaishou",
+      "platform": "kuaishou",
+      "name": "快手",
+      "icon": "快",
+      "avatarStyle": "orange",
+      "audienceProfile": "偏真实、接地气、重视信任和长期使用价值的用户。",
+      "customerPrompt": "语气朴素一点，多讲耐用、实用和价格理由。",
+      "contentStyle": "真人介绍、工厂/门店背书、实用表达。",
+      "titleRules": "简单直接，少包装，多使用价值。",
+      "tagRules": "价格、耐用、实用、信任感。",
+      "forbiddenRules": "避免虚假低价和过度承诺。",
+      "promotionAdvice": "语气朴素，突出实用和长期使用。"
+    },
+    {
+      "id": "profile_shipinhao",
+      "platform": "shipinhao",
+      "name": "视频号",
+      "icon": "视",
+      "avatarStyle": "green",
+      "audienceProfile": "私域和熟人传播用户，更重视可信度、品牌解释和服务承接。",
+      "customerPrompt": "更稳重，适合企业号或私域转化，不要太网感。",
+      "contentStyle": "品牌介绍、产品讲解、案例和活动通知。",
+      "titleRules": "稳重、清楚、低夸张。",
+      "tagRules": "品牌、行业、服务、案例。",
+      "forbiddenRules": "避免标题党和不实背书。",
+      "promotionAdvice": "增强可信度，加入咨询或私域承接话术。"
+    },
+    {
+      "id": "profile_bilibili",
+      "platform": "bilibili",
+      "name": "Bilibili",
+      "icon": "B",
+      "avatarStyle": "cyan",
+      "audienceProfile": "年轻内容消费者，愿意看更完整的测评、教程和拆解，反感生硬广告。",
+      "customerPrompt": "要像认真测评或教程，保留结构和信息密度。",
+      "contentStyle": "测评长标题、教程脚本、对比拆解。",
+      "titleRules": "说明内容价值，避免过短和纯转化标题。",
+      "tagRules": "测评、教程、开箱、生活方式。",
+      "forbiddenRules": "避免硬广口吻和无依据对比。",
+      "promotionAdvice": "多给过程、参数、真实体验和购买判断标准。"
+    },
+    {
+      "id": "profile_tiktok",
+      "platform": "tiktok",
+      "name": "TikTok",
+      "icon": "T",
+      "avatarStyle": "black",
+      "audienceProfile": "海外短视频用户，关注视觉冲击、简短表达、趋势音乐和直接演示。",
+      "customerPrompt": "内容要适合海外短视频，中文后台先生成中文说明和英文标题建议。",
+      "contentStyle": "短视频 hook、英文标题建议、演示型脚本。",
+      "titleRules": "更短、更直接，保留英文标题建议。",
+      "tagRules": "品类英文词、趋势词、场景词。",
+      "forbiddenRules": "避免跨境违规功效和敏感承诺。",
+      "promotionAdvice": "强调画面动作、前 2 秒变化和简短字幕。"
+    },
+    {
+      "id": "profile_baijiahao",
+      "platform": "baijiahao",
+      "name": "百家号",
+      "icon": "百",
+      "avatarStyle": "navy",
+      "audienceProfile": "搜索和资讯阅读用户，偏理性，需要标题清楚、结构完整和信息可信。",
+      "customerPrompt": "更像资讯文章或消费建议，结构要完整。",
+      "contentStyle": "资讯稿、消费建议、产品科普。",
+      "titleRules": "清楚表达主题和价值，少用夸张情绪词。",
+      "tagRules": "行业、品类、消费建议。",
+      "forbiddenRules": "避免虚假新闻式表述和不实数据。",
+      "promotionAdvice": "补充背景、使用建议和注意事项。"
+    },
+    {
+      "id": "profile_toutiao",
+      "platform": "toutiao",
+      "name": "今日头条",
+      "icon": "头",
+      "avatarStyle": "red",
+      "audienceProfile": "泛资讯用户，重视信息效率、标题清晰和可读性。",
+      "customerPrompt": "标题要清楚但不标题党，正文更像实用文章。",
+      "contentStyle": "实用清单、趋势解读、消费建议。",
+      "titleRules": "直接点题，适度悬念，避免过度标题党。",
+      "tagRules": "热点、品类、场景、人群。",
+      "forbiddenRules": "避免夸大、误导和无法验证的数据。",
+      "promotionAdvice": "首段先给结论，再分点展开。"
+    }
+  ],
+  "generatedContent": [
+    {
+      "id": "content_morfedfx_1o5prp",
+      "productId": "prod_mor7hh3f_u45645",
+      "platform": "xiaohongshu",
+      "platformName": "小红书",
+      "title": "风衣1号｜通勤遇到小雨，真的要选防水款吗？",
+      "body": "最近通勤路上天气变化挺快，早上出门还是阴天，到了公司附近就开始飘小雨。对通勤族来说，外套不只是搭配好看，更重要的是能不能应对日常场景。\n\n这次看的是 LumiCare 风衣1号，定位是通勤风衣，价格 999 元，核心卖点是防水。它比较适合经常地铁、步行、骑车接驳的上班族，遇到小雨或湿冷天气时，外层能提供一定的防护感，减少衣服被雨水打湿后的不适。\n\n我的使用建议：\n1. 如果你通勤路上经常遇到阵雨，可以把它当作春秋外套备选；\n2. 搭配衬衫、针织或基础内搭都比较适合办公室场景；\n3. 图片拍摄建议用真实上身、通勤路口、办公室门口这类场景，不要过度修饰产品外观；\n4. 防水表现建议用日常小雨场景表达，不建议写成极端天气装备。\n\n整体更适合想要一件“通勤、简洁、能应对小雨”的风衣的人。购买前建议结合自己的城市天气、通勤距离和穿搭习惯判断。",
+      "hashtags": [
+        "风衣",
+        "通勤族",
+        "通勤好物",
+        "防水风衣",
+        "真实测评",
+        "上班穿搭",
+        "春秋外套"
+      ],
+      "imageUrls": [
+        "https://oss.filenest.top/uploads/89458967-66cd-4bb2-8e78-7ab4d8fdc322.png",
+        "https://oss.filenest.top/uploads/896aec5d-b450-4f88-bf34-e73ff85ec2b8.png"
+      ],
+      "videoScript": "",
+      "videoJob": null,
+      "videoWarning": "",
+      "status": "待审核",
+      "riskLevel": "低",
+      "audit": {
+        "passed": true,
+        "warnings": [],
+        "replacements": [],
+        "safeTitle": "风衣1号｜通勤遇到小雨，真的要选防水款吗？",
+        "safeBody": "最近通勤路上天气变化挺快，早上出门还是阴天，到了公司附近就开始飘小雨。对通勤族来说，外套不只是搭配好看，更重要的是能不能应对日常场景。\n\n这次看的是 LumiCare 风衣1号，定位是通勤风衣，价格 999 元，核心卖点是防水。它比较适合经常地铁、步行、骑车接驳的上班族，遇到小雨或湿冷天气时，外层能提供一定的防护感，减少衣服被雨水打湿后的不适。\n\n我的使用建议：\n1. 如果你通勤路上经常遇到阵雨，可以把它当作春秋外套备选；\n2. 搭配衬衫、针织或基础内搭都比较适合办公室场景；\n3. 图片拍摄建议用真实上身、通勤路口、办公室门口这类场景，不要过度修饰产品外观；\n4. 防水表现建议用日常小雨场景表达，不建议写成极端天气装备。\n\n整体更适合想要一件“通勤、简洁、能应对小雨”的风衣的人。购买前建议结合自己的城市天气、通勤距离和穿搭习惯判断。",
+        "riskLevel": "低"
+      },
+      "generatedBy": "GPT 5.5 文本模型",
+      "imageSource": "GPT Image 2",
+      "basisSources": [
+        "material_library",
+        "user_profile",
+        "prompt_library"
+      ],
+      "source": "AI生成中心",
+      "promptContext": "结合小红书女性与生活方式用户画像，采用真实体验、场景化种草笔记风格；按平台要求突出通勤小雨场景、避坑建议和图片质感，不使用硬广语气；遵循标题疑问句、正文短分段、避免绝对化承诺和虚假价格的规则，并纳入品牌专业、温和、真实体验的语气。；核心卖点：防水；目标人群：通勤族；平台用户画像：女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。；平台风格：种草笔记、清单、测评、场景化标题。；平台补充：强调真实使用体验、图片质感和使用前后场景，不要像硬广。",
+      "createdAt": "2026-05-04T16:41:55.223Z"
+    },
+    {
+      "id": "content_morfg17b_x5ugxt",
+      "productId": "prod_mor7hh3f_u45645",
+      "platform": "douyin",
+      "platformName": "抖音",
+      "title": "风衣1号｜通勤路上怕小雨？这件可以看看",
+      "body": "适合短视频发布描述：\n通勤族选风衣，不只看版型，也要看能不能应对真实天气。LumiCare 风衣1号主打防水，适合日常上班、步行接驳、临时小雨等场景。价格 999 元，建议根据自己的通勤距离和城市气候理性选择。\n\n发布建议：开头直接抛出“通勤遇雨”的问题，中段展示面料遇水、上身通勤、办公室搭配，结尾提醒按实际需求选择，不夸大防护效果。",
+      "hashtags": [
+        "通勤穿搭",
+        "风衣推荐",
+        "防水风衣",
+        "上班族穿搭",
+        "通勤好物",
+        "真实测评"
+      ],
+      "imageUrls": [
+        "https://oss.filenest.top/uploads/eca47a4e-ac71-469c-b3f0-2b57ad88be9c.png",
+        "https://oss.filenest.top/uploads/7b86fb75-fac3-4c6d-ac81-3100b0d339f2.png"
+      ],
+      "videoScript": "【0-3秒｜强钩子】\n画面：早高峰路口，天空阴沉，模特穿风衣快步通勤。\n口播：通勤路上突然下小雨，外套只好看可不够。\n字幕：通勤遇小雨，风衣怎么选？\n\n【3-8秒｜提出痛点】\n画面：手拿包、进地铁、走到公司门口的连续镜头。\n口播：很多上班族早上出门没带伞，或者只是一小段路要走，外套被打湿会影响一整天的状态。\n字幕：地铁接驳 / 步行上班 / 阵雨天气\n\n【8-16秒｜产品出现】\n画面：LumiCare 风衣1号挂拍与上身切换，保持产品外观真实。\n口播：这件 LumiCare 风衣1号，定位是通勤风衣，重点卖点是防水，日常小雨场景会更有安全感。\n字幕：LumiCare 风衣1号｜通勤风衣｜防水\n\n【16-24秒｜场景展示】\n画面：轻微水珠落在衣服表面、模特走进办公室、搭配衬衫或基础内搭。\n口播：它更适合城市通勤、春秋外搭、办公室穿搭，不建议把它当成极端天气装备来理解。\n字幕：适合日常通勤，不夸大使用场景\n\n【24-30秒｜理性引导】\n画面：镜前整理衣领，展示整体造型。\n口播：如果你经常遇到小雨通勤，又想要一件简洁耐看的风衣，可以把 999 元的风衣1号加入对比清单。\n字幕：按通勤距离和天气需求选择",
+      "videoJob": null,
+      "videoWarning": "",
+      "status": "待审核",
+      "riskLevel": "低",
+      "audit": {
+        "passed": true,
+        "warnings": [],
+        "replacements": [],
+        "safeTitle": "风衣1号｜通勤路上怕小雨？这件可以看看",
+        "safeBody": "适合短视频发布描述：\n通勤族选风衣，不只看版型，也要看能不能应对真实天气。LumiCare 风衣1号主打防水，适合日常上班、步行接驳、临时小雨等场景。价格 999 元，建议根据自己的通勤距离和城市气候理性选择。\n\n发布建议：开头直接抛出“通勤遇雨”的问题，中段展示面料遇水、上身通勤、办公室搭配，结尾提醒按实际需求选择，不夸大防护效果。",
+        "riskLevel": "低"
+      },
+      "generatedBy": "GPT 5.5 文本模型",
+      "imageSource": "GPT Image 2",
+      "basisSources": [
+        "material_library",
+        "user_profile",
+        "prompt_library"
+      ],
+      "source": "AI生成中心",
+      "promptContext": "结合抖音泛兴趣短视频用户停留时间短的特点，采用前三秒钩子、问题到解决方案、对比场景和动作指令的结构；使用平台要求的口播与分镜脚本，直接呈现通勤遇雨痛点和防水卖点；遵循避免诱导性夸张、无法验证效果承诺的规则，并保持品牌专业、温和、真实体验的表达。；核心卖点：防水；目标人群：通勤族；平台用户画像：刷短视频的泛兴趣用户，停留时间短，容易被强开头和明确结果吸引。；平台风格：短视频标题、口播脚本、分镜脚本。；平台补充：前三秒要有钩子，适合做口播和短视频脚本。",
+      "createdAt": "2026-05-04T16:43:22.851Z"
+    },
+    {
+      "id": "content_moqqvjtf_l54u87",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "xiaohongshu",
+      "platformName": "小红书",
+      "title": "换个场景看斯凯奇风衣，比硬推更容易种草",
+      "body": "最近在整理风衣清单，这款斯凯奇风衣比较适合通勤族。\n\n我会先看三个点：防风。目前参考价格 888，如果你也在找同类产品，可以先从使用场景和真实体验判断。\n\n发布前提示：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；用户画像：女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。；内容风格：种草笔记、清单、测评、场景化标题。；标题规则：疑问句、强共鸣、生活场景，控制夸张词。；发布建议：保留真实试用感，图片要清爽，正文分段短。；客户提示：强调真实使用体验、图片质感和使用前后场景，不要像硬广。",
+      "hashtags": [
+        "风衣",
+        "真实测评",
+        "种草笔记",
+        "通勤好物"
+      ],
+      "imageUrls": [
+        "/generated-assets/content_moqqvjtf_l54u87.svg"
+      ],
+      "videoScript": "",
+      "videoJob": null,
+      "videoWarning": "",
+      "status": "已通过",
+      "riskLevel": "低",
+      "audit": {
+        "passed": true,
+        "warnings": [],
+        "replacements": [],
+        "safeTitle": "换个场景看斯凯奇风衣，比硬推更容易种草",
+        "safeBody": "最近在整理风衣清单，这款斯凯奇风衣比较适合通勤族。\n\n我会先看三个点：防风。目前参考价格 888，如果你也在找同类产品，可以先从使用场景和真实体验判断。\n\n发布前提示：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；用户画像：女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。；内容风格：种草笔记、清单、测评、场景化标题。；标题规则：疑问句、强共鸣、生活场景，控制夸张词。；发布建议：保留真实试用感，图片要清爽，正文分段短。；客户提示：强调真实使用体验、图片质感和使用前后场景，不要像硬广。",
+        "riskLevel": "低"
+      },
+      "generatedBy": "本地模板",
+      "modelWarning": "模型接口超时，已使用本地模板兜底。",
+      "imageSource": "素材库图文卡片",
+      "imageWarning": "模型接口超时，已使用本地模板兜底。",
+      "basisSources": [
+        "material_library",
+        "user_profile",
+        "prompt_library"
+      ],
+      "source": "AI生成中心",
+      "promptContext": "客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；用户画像：女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。；内容风格：种草笔记、清单、测评、场景化标题。；标题规则：疑问句、强共鸣、生活场景，控制夸张词。；发布建议：保留真实试用感，图片要清爽，正文分段短。；客户提示：强调真实使用体验、图片质感和使用前后场景，不要像硬广。；核心卖点：防风；目标人群：通勤族；平台用户画像：女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。；平台风格：种草笔记、清单、测评、场景化标题。；客户提示：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；平台补充：强调真实使用体验、图片质感和使用前后场景，不要像硬广。",
+      "createdAt": "2026-05-04T05:14:28.805Z"
+    },
+    {
+      "id": "content_moqqvz9h_3rjh84",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "douyin",
+      "platformName": "抖音",
+      "title": "斯凯奇风衣适合谁？3 个场景说清楚",
+      "body": "斯凯奇风衣：如果你正在找一款风衣，先看这 3 点：防风。适合通勤族，参考价格 888。发布时重点放在开头钩子、画面动作和真实演示，避免夸张承诺。",
+      "hashtags": [
+        "风衣",
+        "好物测评",
+        "产品推荐",
+        "专业种草",
+        "短视频脚本",
+        "强钩子",
+        "转化"
+      ],
+      "imageUrls": [
+        "/generated-assets/content_moqqvz9h_3rjh84.svg"
+      ],
+      "videoScript": "开场：很多人买风衣只看价格，但真正影响体验的是场景。\n展示：拿出斯凯奇风衣，依次讲防风。\n收束：适合通勤族，购买前按自己的使用频率选择。",
+      "videoJob": null,
+      "videoWarning": "",
+      "status": "已通过",
+      "riskLevel": "低",
+      "audit": {
+        "passed": true,
+        "warnings": [],
+        "replacements": [],
+        "safeTitle": "斯凯奇风衣适合谁？3 个场景说清楚",
+        "safeBody": "斯凯奇风衣：如果你正在找一款风衣，先看这 3 点：防风。适合通勤族，参考价格 888。发布时重点放在开头钩子、画面动作和真实演示，避免夸张承诺。",
+        "riskLevel": "低"
+      },
+      "generatedBy": "本地模板",
+      "modelWarning": "模型接口超时，已使用本地模板兜底。",
+      "imageSource": "素材库图文卡片",
+      "imageWarning": "模型接口超时，已使用本地模板兜底。",
+      "basisSources": [
+        "material_library",
+        "user_profile",
+        "prompt_library"
+      ],
+      "source": "AI生成中心",
+      "promptContext": "客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；用户画像：刷短视频的泛兴趣用户，停留时间短，容易被强开头和明确结果吸引。；内容风格：短视频标题、口播脚本、分镜脚本。；标题规则：开头 3 秒有钩子，标题直接给结果。；发布建议：强调问题、解决方案、对比和动作指令。；客户提示：前三秒要有钩子，适合做口播和短视频脚本。；核心卖点：防风；目标人群：通勤族；平台用户画像：刷短视频的泛兴趣用户，停留时间短，容易被强开头和明确结果吸引。；平台风格：短视频标题、口播脚本、分镜脚本。；客户提示：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；平台补充：前三秒要有钩子，适合做口播和短视频脚本。",
+      "createdAt": "2026-05-04T05:14:48.814Z"
+    },
+    {
+      "id": "content_moqn60hq_moam61",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "xiaohongshu",
+      "platformName": "小红书",
+      "title": "换个场景看斯凯奇风衣，比硬推更容易种草",
+      "body": "最近在整理风衣清单，这款斯凯奇风衣比较适合通勤族。\n\n我会先看三个点：防风。目前参考价格 888，如果你也在找同类产品，可以先从使用场景和真实体验判断。\n\n发布前提示：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；用户画像：女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。；内容风格：种草笔记、清单、测评、场景化标题。；标题规则：疑问句、强共鸣、生活场景，控制夸张词。；发布建议：保留真实试用感，图片要清爽，正文分段短。；客户提示：强调真实使用体验、图片质感和使用前后场景，不要像硬广。",
+      "hashtags": [
+        "风衣",
+        "真实测评",
+        "种草笔记",
+        "通勤好物"
+      ],
+      "imageUrls": [
+        "/generated-assets/content_moqn60hq_moam61.svg"
+      ],
+      "videoScript": "",
+      "videoJob": null,
+      "videoWarning": "",
+      "status": "已通过",
+      "riskLevel": "低",
+      "audit": {
+        "passed": true,
+        "warnings": [],
+        "replacements": [],
+        "safeTitle": "换个场景看斯凯奇风衣，比硬推更容易种草",
+        "safeBody": "最近在整理风衣清单，这款斯凯奇风衣比较适合通勤族。\n\n我会先看三个点：防风。目前参考价格 888，如果你也在找同类产品，可以先从使用场景和真实体验判断。\n\n发布前提示：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；用户画像：女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。；内容风格：种草笔记、清单、测评、场景化标题。；标题规则：疑问句、强共鸣、生活场景，控制夸张词。；发布建议：保留真实试用感，图片要清爽，正文分段短。；客户提示：强调真实使用体验、图片质感和使用前后场景，不要像硬广。",
+        "riskLevel": "低"
+      },
+      "generatedBy": "本地模板",
+      "modelWarning": "模型接口超时，已使用本地模板兜底。",
+      "imageSource": "素材库图文卡片",
+      "imageWarning": "模型接口超时，已使用本地模板兜底。",
+      "basisSources": [
+        "material_library",
+        "user_profile",
+        "prompt_library"
+      ],
+      "source": "AI生成中心",
+      "promptContext": "客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；用户画像：女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。；内容风格：种草笔记、清单、测评、场景化标题。；标题规则：疑问句、强共鸣、生活场景，控制夸张词。；发布建议：保留真实试用感，图片要清爽，正文分段短。；客户提示：强调真实使用体验、图片质感和使用前后场景，不要像硬广。；核心卖点：防风；目标人群：通勤族；平台用户画像：女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。；平台风格：种草笔记、清单、测评、场景化标题。；客户提示：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；平台补充：强调真实使用体验、图片质感和使用前后场景，不要像硬广。",
+      "createdAt": "2026-05-04T03:30:38.508Z"
+    },
+    {
+      "id": "content_moqn6fxo_aca4gi",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "douyin",
+      "platformName": "抖音",
+      "title": "斯凯奇风衣适合谁？3 个场景说清楚",
+      "body": "斯凯奇风衣：如果你正在找一款风衣，先看这 3 点：防风。适合通勤族，参考价格 888。发布时重点放在开头钩子、画面动作和真实演示，避免夸张承诺。",
+      "hashtags": [
+        "风衣",
+        "好物测评",
+        "产品推荐",
+        "专业种草",
+        "短视频脚本",
+        "强钩子",
+        "转化"
+      ],
+      "imageUrls": [
+        "/generated-assets/content_moqn6fxo_aca4gi.svg"
+      ],
+      "videoScript": "开场：很多人买风衣只看价格，但真正影响体验的是场景。\n展示：拿出斯凯奇风衣，依次讲防风。\n收束：适合通勤族，购买前按自己的使用频率选择。",
+      "videoJob": null,
+      "videoWarning": "",
+      "status": "已通过",
+      "riskLevel": "低",
+      "audit": {
+        "passed": true,
+        "warnings": [],
+        "replacements": [],
+        "safeTitle": "斯凯奇风衣适合谁？3 个场景说清楚",
+        "safeBody": "斯凯奇风衣：如果你正在找一款风衣，先看这 3 点：防风。适合通勤族，参考价格 888。发布时重点放在开头钩子、画面动作和真实演示，避免夸张承诺。",
+        "riskLevel": "低"
+      },
+      "generatedBy": "本地模板",
+      "modelWarning": "模型接口超时，已使用本地模板兜底。",
+      "imageSource": "素材库图文卡片",
+      "imageWarning": "模型接口超时，已使用本地模板兜底。",
+      "basisSources": [
+        "material_library",
+        "user_profile",
+        "prompt_library"
+      ],
+      "source": "AI生成中心",
+      "promptContext": "客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；用户画像：刷短视频的泛兴趣用户，停留时间短，容易被强开头和明确结果吸引。；内容风格：短视频标题、口播脚本、分镜脚本。；标题规则：开头 3 秒有钩子，标题直接给结果。；发布建议：强调问题、解决方案、对比和动作指令。；客户提示：前三秒要有钩子，适合做口播和短视频脚本。；核心卖点：防风；目标人群：通勤族；平台用户画像：刷短视频的泛兴趣用户，停留时间短，容易被强开头和明确结果吸引。；平台风格：短视频标题、口播脚本、分镜脚本。；客户提示：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；平台补充：前三秒要有钩子，适合做口播和短视频脚本。",
+      "createdAt": "2026-05-04T03:30:58.523Z"
+    },
+    {
+      "id": "content_moqmn0ia_qsb79v",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "xiaohongshu",
+      "platformName": "小红书",
+      "title": "换个场景看斯凯奇风衣，比硬推更容易种草",
+      "body": "最近在整理风衣清单，这款斯凯奇风衣比较适合通勤族。\n\n我会先看三个点：防风。目前参考价格 888，如果你也在找同类产品，可以先从使用场景和真实体验判断。\n\n发布前提示：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；用户画像：女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。；内容风格：种草笔记、清单、测评、场景化标题。；标题规则：疑问句、强共鸣、生活场景，控制夸张词。；发布建议：保留真实试用感，图片要清爽，正文分段短。；客户提示：强调真实使用体验、图片质感和使用前后场景，不要像硬广。",
+      "hashtags": [
+        "风衣",
+        "真实测评",
+        "种草笔记",
+        "通勤好物"
+      ],
+      "imageUrls": [
+        "/generated-assets/content_moqmn0ia_qsb79v.svg"
+      ],
+      "videoScript": "",
+      "videoJob": null,
+      "videoWarning": "",
+      "status": "已通过",
+      "riskLevel": "低",
+      "audit": {
+        "passed": true,
+        "warnings": [],
+        "replacements": [],
+        "safeTitle": "换个场景看斯凯奇风衣，比硬推更容易种草",
+        "safeBody": "最近在整理风衣清单，这款斯凯奇风衣比较适合通勤族。\n\n我会先看三个点：防风。目前参考价格 888，如果你也在找同类产品，可以先从使用场景和真实体验判断。\n\n发布前提示：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；用户画像：女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。；内容风格：种草笔记、清单、测评、场景化标题。；标题规则：疑问句、强共鸣、生活场景，控制夸张词。；发布建议：保留真实试用感，图片要清爽，正文分段短。；客户提示：强调真实使用体验、图片质感和使用前后场景，不要像硬广。",
+        "riskLevel": "低"
+      },
+      "generatedBy": "本地模板",
+      "modelWarning": "模型接口超时，已使用本地模板兜底。",
+      "imageSource": "素材库图文卡片",
+      "imageWarning": "模型接口超时，已使用本地模板兜底。",
+      "basisSources": [
+        "material_library",
+        "user_profile",
+        "prompt_library"
+      ],
+      "source": "AI生成中心",
+      "promptContext": "客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；用户画像：女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。；内容风格：种草笔记、清单、测评、场景化标题。；标题规则：疑问句、强共鸣、生活场景，控制夸张词。；发布建议：保留真实试用感，图片要清爽，正文分段短。；客户提示：强调真实使用体验、图片质感和使用前后场景，不要像硬广。；核心卖点：防风；目标人群：通勤族；平台用户画像：女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。；平台风格：种草笔记、清单、测评、场景化标题。；客户提示：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；平台补充：强调真实使用体验、图片质感和使用前后场景，不要像硬广。",
+      "createdAt": "2026-05-04T03:15:52.054Z"
+    },
+    {
+      "id": "content_moqmnfxy_zkf03g",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "douyin",
+      "platformName": "抖音",
+      "title": "斯凯奇风衣适合谁？3 个场景说清楚",
+      "body": "斯凯奇风衣：如果你正在找一款风衣，先看这 3 点：防风。适合通勤族，参考价格 888。发布时重点放在开头钩子、画面动作和真实演示，避免夸张承诺。",
+      "hashtags": [
+        "风衣",
+        "好物测评",
+        "产品推荐",
+        "促销转化",
+        "短视频脚本",
+        "强钩子",
+        "转化"
+      ],
+      "imageUrls": [
+        "/generated-assets/content_moqmnfxy_zkf03g.svg"
+      ],
+      "videoScript": "开场：很多人买风衣只看价格，但真正影响体验的是场景。\n展示：拿出斯凯奇风衣，依次讲防风。\n收束：适合通勤族，购买前按自己的使用频率选择。",
+      "videoJob": null,
+      "videoWarning": "",
+      "status": "已通过",
+      "riskLevel": "低",
+      "audit": {
+        "passed": true,
+        "warnings": [],
+        "replacements": [],
+        "safeTitle": "斯凯奇风衣适合谁？3 个场景说清楚",
+        "safeBody": "斯凯奇风衣：如果你正在找一款风衣，先看这 3 点：防风。适合通勤族，参考价格 888。发布时重点放在开头钩子、画面动作和真实演示，避免夸张承诺。",
+        "riskLevel": "低"
+      },
+      "generatedBy": "本地模板",
+      "modelWarning": "模型接口超时，已使用本地模板兜底。",
+      "imageSource": "素材库图文卡片",
+      "imageWarning": "模型接口超时，已使用本地模板兜底。",
+      "basisSources": [
+        "material_library",
+        "user_profile",
+        "prompt_library"
+      ],
+      "source": "AI生成中心",
+      "promptContext": "客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；用户画像：刷短视频的泛兴趣用户，停留时间短，容易被强开头和明确结果吸引。；内容风格：短视频标题、口播脚本、分镜脚本。；标题规则：开头 3 秒有钩子，标题直接给结果。；发布建议：强调问题、解决方案、对比和动作指令。；客户提示：前三秒要有钩子，适合做口播和短视频脚本。；核心卖点：防风；目标人群：通勤族；平台用户画像：刷短视频的泛兴趣用户，停留时间短，容易被强开头和明确结果吸引。；平台风格：短视频标题、口播脚本、分镜脚本。；客户提示：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；平台补充：前三秒要有钩子，适合做口播和短视频脚本。",
+      "createdAt": "2026-05-04T03:16:12.059Z"
+    },
+    {
+      "id": "content_moqmnvdn_dxf9z0",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "kuaishou",
+      "platformName": "快手",
+      "title": "斯凯奇风衣，日常用着顺手才是真的",
+      "body": "这款斯凯奇风衣不是靠夸张包装，主要看中防风。日常用起来省心，适合通勤族。参考价格 888，发布前建议再核对库存和活动价。",
+      "hashtags": [
+        "风衣",
+        "实用好物",
+        "真实分享"
+      ],
+      "imageUrls": [
+        "/generated-assets/content_moqmnvdn_dxf9z0.svg"
+      ],
+      "videoScript": "真人出镜介绍产品，先说为什么买，再展示细节，最后提醒按需求选择。",
+      "videoJob": null,
+      "videoWarning": "",
+      "status": "已通过",
+      "riskLevel": "低",
+      "audit": {
+        "passed": true,
+        "warnings": [],
+        "replacements": [],
+        "safeTitle": "斯凯奇风衣，日常用着顺手才是真的",
+        "safeBody": "这款斯凯奇风衣不是靠夸张包装，主要看中防风。日常用起来省心，适合通勤族。参考价格 888，发布前建议再核对库存和活动价。",
+        "riskLevel": "低"
+      },
+      "generatedBy": "本地模板",
+      "modelWarning": "模型接口超时，已使用本地模板兜底。",
+      "imageSource": "素材库图文卡片",
+      "imageWarning": "模型接口超时，已使用本地模板兜底。",
+      "basisSources": [
+        "material_library",
+        "user_profile",
+        "prompt_library"
+      ],
+      "source": "AI生成中心",
+      "promptContext": "客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；用户画像：偏真实、接地气、重视信任和长期使用价值的用户。；内容风格：真人介绍、工厂/门店背书、实用表达。；标题规则：简单直接，少包装，多使用价值。；发布建议：语气朴素，突出实用和长期使用。；客户提示：语气朴素一点，多讲耐用、实用和价格理由。；核心卖点：防风；目标人群：通勤族；平台用户画像：偏真实、接地气、重视信任和长期使用价值的用户。；平台风格：真人介绍、工厂/门店背书、实用表达。；客户提示：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；平台补充：语气朴素一点，多讲耐用、实用和价格理由。",
+      "createdAt": "2026-05-04T03:16:32.073Z"
+    },
+    {
+      "id": "content_moqmoatl_21vhwc",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "shipinhao",
+      "platformName": "视频号",
+      "title": "LumiCare 斯凯奇风衣产品介绍",
+      "body": "斯凯奇风衣面向通勤族，核心特点是防风。我们建议结合真实使用场景了解产品，发布前可咨询客服确认规格、库存和活动信息。",
+      "hashtags": [
+        "LumiCare",
+        "风衣",
+        "产品介绍"
+      ],
+      "imageUrls": [
+        "/generated-assets/content_moqmoatl_21vhwc.svg"
+      ],
+      "videoScript": "第一段介绍品牌和产品定位；第二段讲使用场景；第三段给出咨询或私域承接话术。",
+      "videoJob": null,
+      "videoWarning": "",
+      "status": "已通过",
+      "riskLevel": "低",
+      "audit": {
+        "passed": true,
+        "warnings": [],
+        "replacements": [],
+        "safeTitle": "LumiCare 斯凯奇风衣产品介绍",
+        "safeBody": "斯凯奇风衣面向通勤族，核心特点是防风。我们建议结合真实使用场景了解产品，发布前可咨询客服确认规格、库存和活动信息。",
+        "riskLevel": "低"
+      },
+      "generatedBy": "本地模板",
+      "modelWarning": "模型接口超时，已使用本地模板兜底。",
+      "imageSource": "素材库图文卡片",
+      "imageWarning": "模型接口超时，已使用本地模板兜底。",
+      "basisSources": [
+        "material_library",
+        "user_profile",
+        "prompt_library"
+      ],
+      "source": "AI生成中心",
+      "promptContext": "客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；用户画像：私域和熟人传播用户，更重视可信度、品牌解释和服务承接。；内容风格：品牌介绍、产品讲解、案例和活动通知。；标题规则：稳重、清楚、低夸张。；发布建议：增强可信度，加入咨询或私域承接话术。；客户提示：更稳重，适合企业号或私域转化，不要太网感。；核心卖点：防风；目标人群：通勤族；平台用户画像：私域和熟人传播用户，更重视可信度、品牌解释和服务承接。；平台风格：品牌介绍、产品讲解、案例和活动通知。；客户提示：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；平台补充：更稳重，适合企业号或私域转化，不要太网感。",
+      "createdAt": "2026-05-04T03:16:52.086Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "review_morfhwtf_zxymiz",
+      "contentId": "content_morfg17b_x5ugxt",
+      "title": "风衣1号｜通勤路上怕小雨？这件可以看看",
+      "platform": "抖音",
+      "submitter": "张晓安",
+      "reviewer": "待分配",
+      "status": "待审核",
+      "priority": "中",
+      "submittedAt": "2026-05-04T16:43:22.851Z",
+      "note": "系统初审通过，等待人工确认。"
+    },
+    {
+      "id": "review_morfhwtf_x20p3d",
+      "contentId": "content_morfedfx_1o5prp",
+      "title": "风衣1号｜通勤遇到小雨，真的要选防水款吗？",
+      "platform": "小红书",
+      "submitter": "张晓安",
+      "reviewer": "待分配",
+      "status": "待审核",
+      "priority": "中",
+      "submittedAt": "2026-05-04T16:43:22.851Z",
+      "note": "系统初审通过，等待人工确认。"
+    },
+    {
+      "id": "review_moqqwepa_resvhl",
+      "contentId": "content_moqqvz9h_3rjh84",
+      "title": "斯凯奇风衣适合谁？3 个场景说清楚",
+      "platform": "抖音",
+      "submitter": "张晓安",
+      "reviewer": "张晓安",
+      "status": "已通过",
+      "priority": "中",
+      "submittedAt": "2026-05-04T05:14:48.814Z",
+      "note": "人工审核通过。",
+      "decidedAt": "2026-05-04T12:56:49.368Z"
+    },
+    {
+      "id": "review_moqqwepa_a2n88w",
+      "contentId": "content_moqqvjtf_l54u87",
+      "title": "换个场景看斯凯奇风衣，比硬推更容易种草",
+      "platform": "小红书",
+      "submitter": "张晓安",
+      "reviewer": "张晓安",
+      "status": "已通过",
+      "priority": "中",
+      "submittedAt": "2026-05-04T05:14:48.814Z",
+      "note": "人工审核通过。",
+      "decidedAt": "2026-05-04T12:56:50.325Z"
+    },
+    {
+      "id": "review_moqn6vdo_y775o2",
+      "contentId": "content_moqn6fxo_aca4gi",
+      "title": "斯凯奇风衣适合谁？3 个场景说清楚",
+      "platform": "抖音",
+      "submitter": "张晓安",
+      "reviewer": "张晓安",
+      "status": "已通过",
+      "priority": "中",
+      "submittedAt": "2026-05-04T03:30:58.524Z",
+      "note": "人工审核通过。",
+      "decidedAt": "2026-05-04T05:13:45.691Z"
+    },
+    {
+      "id": "review_moqn6vdn_a88j6r",
+      "contentId": "content_moqn60hq_moam61",
+      "title": "换个场景看斯凯奇风衣，比硬推更容易种草",
+      "platform": "小红书",
+      "submitter": "张晓安",
+      "reviewer": "张晓安",
+      "status": "已通过",
+      "priority": "中",
+      "submittedAt": "2026-05-04T03:30:58.523Z",
+      "note": "人工审核通过。",
+      "decidedAt": "2026-05-04T05:13:46.249Z"
+    },
+    {
+      "id": "review_moqmoq9i_3gyj43",
+      "contentId": "content_moqmoatl_21vhwc",
+      "title": "LumiCare 斯凯奇风衣产品介绍",
+      "platform": "视频号",
+      "submitter": "张晓安",
+      "reviewer": "张晓安",
+      "status": "已通过",
+      "priority": "中",
+      "submittedAt": "2026-05-04T03:16:52.086Z",
+      "note": "人工审核通过。",
+      "decidedAt": "2026-05-04T05:13:46.634Z"
+    },
+    {
+      "id": "review_moqmoq9i_g67qsu",
+      "contentId": "content_moqmnvdn_dxf9z0",
+      "title": "斯凯奇风衣，日常用着顺手才是真的",
+      "platform": "快手",
+      "submitter": "张晓安",
+      "reviewer": "张晓安",
+      "status": "已通过",
+      "priority": "中",
+      "submittedAt": "2026-05-04T03:16:52.086Z",
+      "note": "人工审核通过。",
+      "decidedAt": "2026-05-04T05:13:47.143Z"
+    },
+    {
+      "id": "review_moqmoq9i_rz86xu",
+      "contentId": "content_moqmnfxy_zkf03g",
+      "title": "斯凯奇风衣适合谁？3 个场景说清楚",
+      "platform": "抖音",
+      "submitter": "张晓安",
+      "reviewer": "张晓安",
+      "status": "已通过",
+      "priority": "中",
+      "submittedAt": "2026-05-04T03:16:52.086Z",
+      "note": "人工审核通过。",
+      "decidedAt": "2026-05-04T05:13:47.474Z"
+    },
+    {
+      "id": "review_moqmoq9i_b8gtg4",
+      "contentId": "content_moqmn0ia_qsb79v",
+      "title": "换个场景看斯凯奇风衣，比硬推更容易种草",
+      "platform": "小红书",
+      "submitter": "张晓安",
+      "reviewer": "张晓安",
+      "status": "已通过",
+      "priority": "中",
+      "submittedAt": "2026-05-04T03:16:52.086Z",
+      "note": "人工审核通过。",
+      "decidedAt": "2026-05-04T05:13:48.547Z"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "account_xiaohongshu_main",
+      "platform": "xiaohongshu",
+      "platformName": "小红书",
+      "accountName": "LumiCare 官方运营号",
+      "loginStatus": "需要登录",
+      "publishMode": "半自动发布",
+      "defaultSchedule": "当天 12:00",
+      "manualReviewRequired": true,
+      "retryLimit": 2,
+      "lastLoginAt": null
+    },
+    {
+      "id": "account_douyin_main",
+      "platform": "douyin",
+      "platformName": "抖音",
+      "accountName": "LumiCare 官方运营号",
+      "loginStatus": "已登录",
+      "publishMode": "自动发布",
+      "defaultSchedule": "次日 10:00",
+      "manualReviewRequired": true,
+      "retryLimit": 1,
+      "lastLoginAt": "2026-05-01T01:00:00.000Z"
+    },
+    {
+      "id": "account_kuaishou_main",
+      "platform": "kuaishou",
+      "platformName": "快手",
+      "accountName": "DailyMate 官方运营号",
+      "loginStatus": "已登录",
+      "publishMode": "自动发布",
+      "defaultSchedule": "当天 12:00",
+      "manualReviewRequired": true,
+      "retryLimit": 1,
+      "lastLoginAt": "2026-05-01T01:00:00.000Z"
+    },
+    {
+      "id": "account_shipinhao_main",
+      "platform": "shipinhao",
+      "platformName": "视频号",
+      "accountName": "DailyMate 官方运营号",
+      "loginStatus": "已登录",
+      "publishMode": "自动发布",
+      "defaultSchedule": "次日 10:00",
+      "manualReviewRequired": true,
+      "retryLimit": 1,
+      "lastLoginAt": "2026-05-01T01:00:00.000Z"
+    },
+    {
+      "id": "account_bilibili_main",
+      "platform": "bilibili",
+      "platformName": "Bilibili",
+      "accountName": "DailyMate 官方运营号",
+      "loginStatus": "已登录",
+      "publishMode": "自动发布",
+      "defaultSchedule": "当天 12:00",
+      "manualReviewRequired": true,
+      "retryLimit": 1,
+      "lastLoginAt": "2026-05-01T01:00:00.000Z"
+    },
+    {
+      "id": "account_tiktok_main",
+      "platform": "tiktok",
+      "platformName": "TikTok",
+      "accountName": "DailyMate 官方运营号",
+      "loginStatus": "已登录",
+      "publishMode": "自动发布",
+      "defaultSchedule": "次日 10:00",
+      "manualReviewRequired": true,
+      "retryLimit": 1,
+      "lastLoginAt": "2026-05-01T01:00:00.000Z"
+    },
+    {
+      "id": "account_baijiahao_main",
+      "platform": "baijiahao",
+      "platformName": "百家号",
+      "accountName": "DailyMate 官方运营号",
+      "loginStatus": "已登录",
+      "publishMode": "自动发布",
+      "defaultSchedule": "当天 12:00",
+      "manualReviewRequired": true,
+      "retryLimit": 1,
+      "lastLoginAt": "2026-05-01T01:00:00.000Z"
+    },
+    {
+      "id": "account_toutiao_main",
+      "platform": "toutiao",
+      "platformName": "今日头条",
+      "accountName": "DailyMate 官方运营号",
+      "loginStatus": "已登录",
+      "publishMode": "自动发布",
+      "defaultSchedule": "次日 10:00",
+      "manualReviewRequired": true,
+      "retryLimit": 1,
+      "lastLoginAt": "2026-05-01T01:00:00.000Z"
+    }
+  ],
+  "publishTasks": [
+    {
+      "id": "task_morfhwtf_j17xp0",
+      "contentId": "content_morfg17b_x5ugxt",
+      "productId": "prod_mor7hh3f_u45645",
+      "platform": "douyin",
+      "platformName": "抖音",
+      "accountId": "account_douyin_main",
+      "title": "风衣1号｜通勤路上怕小雨？这件可以看看",
+      "publishTime": null,
+      "status": "待审核",
+      "source": "AI生成中心自动流入",
+      "progress": 10,
+      "errorMessage": "生成结果已自动进入发布中心，等待审核通过后才会继续发布。",
+      "retryCount": 0,
+      "screenshot": "",
+      "suspended": null,
+      "createdAt": "2026-05-04T16:43:22.851Z"
+    },
+    {
+      "id": "task_morfhwtf_hrnxbb",
+      "contentId": "content_morfedfx_1o5prp",
+      "productId": "prod_mor7hh3f_u45645",
+      "platform": "xiaohongshu",
+      "platformName": "小红书",
+      "accountId": "account_xiaohongshu_main",
+      "title": "风衣1号｜通勤遇到小雨，真的要选防水款吗？",
+      "publishTime": null,
+      "status": "待审核",
+      "source": "AI生成中心自动流入",
+      "progress": 10,
+      "errorMessage": "生成结果已自动进入发布中心，等待审核通过后才会继续发布。",
+      "retryCount": 0,
+      "screenshot": "",
+      "suspended": null,
+      "createdAt": "2026-05-04T16:43:22.851Z"
+    },
+    {
+      "id": "task_mor7eryg_8s8f6w",
+      "contentId": "content_moqqvjtf_l54u87",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "toutiao",
+      "platformName": "今日头条",
+      "accountId": "account_toutiao_main",
+      "title": "换个场景看斯凯奇风衣，比硬推更容易种草",
+      "publishTime": "2026-05-04T13:56:59.652Z",
+      "status": "待发布",
+      "source": "发布中心手动创建",
+      "progress": 0,
+      "errorMessage": "",
+      "retryCount": 0,
+      "screenshot": "",
+      "suspended": null,
+      "createdAt": "2026-05-04T12:56:59.656Z"
+    },
+    {
+      "id": "task_mor7eryg_1yg5o6",
+      "contentId": "content_moqqvjtf_l54u87",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "baijiahao",
+      "platformName": "百家号",
+      "accountId": "account_baijiahao_main",
+      "title": "换个场景看斯凯奇风衣，比硬推更容易种草",
+      "publishTime": "2026-05-04T13:56:59.652Z",
+      "status": "待发布",
+      "source": "发布中心手动创建",
+      "progress": 0,
+      "errorMessage": "",
+      "retryCount": 0,
+      "screenshot": "",
+      "suspended": null,
+      "createdAt": "2026-05-04T12:56:59.656Z"
+    },
+    {
+      "id": "task_mor7eryg_uiodkl",
+      "contentId": "content_moqqvjtf_l54u87",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "tiktok",
+      "platformName": "TikTok",
+      "accountId": "account_tiktok_main",
+      "title": "换个场景看斯凯奇风衣，比硬推更容易种草",
+      "publishTime": "2026-05-04T13:56:59.652Z",
+      "status": "待发布",
+      "source": "发布中心手动创建",
+      "progress": 0,
+      "errorMessage": "",
+      "retryCount": 0,
+      "screenshot": "",
+      "suspended": null,
+      "createdAt": "2026-05-04T12:56:59.656Z"
+    },
+    {
+      "id": "task_mor7eryg_tjjjar",
+      "contentId": "content_moqqvjtf_l54u87",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "bilibili",
+      "platformName": "Bilibili",
+      "accountId": "account_bilibili_main",
+      "title": "换个场景看斯凯奇风衣，比硬推更容易种草",
+      "publishTime": "2026-05-04T13:56:59.652Z",
+      "status": "待发布",
+      "source": "发布中心手动创建",
+      "progress": 0,
+      "errorMessage": "",
+      "retryCount": 0,
+      "screenshot": "",
+      "suspended": null,
+      "createdAt": "2026-05-04T12:56:59.656Z"
+    },
+    {
+      "id": "task_mor7eryg_zu5ohg",
+      "contentId": "content_moqqvjtf_l54u87",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "shipinhao",
+      "platformName": "视频号",
+      "accountId": "account_shipinhao_main",
+      "title": "换个场景看斯凯奇风衣，比硬推更容易种草",
+      "publishTime": "2026-05-04T13:56:59.652Z",
+      "status": "待发布",
+      "source": "发布中心手动创建",
+      "progress": 0,
+      "errorMessage": "",
+      "retryCount": 0,
+      "screenshot": "",
+      "suspended": null,
+      "createdAt": "2026-05-04T12:56:59.656Z"
+    },
+    {
+      "id": "task_mor7eryg_hxwokv",
+      "contentId": "content_moqqvjtf_l54u87",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "kuaishou",
+      "platformName": "快手",
+      "accountId": "account_kuaishou_main",
+      "title": "换个场景看斯凯奇风衣，比硬推更容易种草",
+      "publishTime": "2026-05-04T13:56:59.652Z",
+      "status": "待发布",
+      "source": "发布中心手动创建",
+      "progress": 0,
+      "errorMessage": "",
+      "retryCount": 0,
+      "screenshot": "",
+      "suspended": null,
+      "createdAt": "2026-05-04T12:56:59.656Z"
+    },
+    {
+      "id": "task_mor7eryg_5lce05",
+      "contentId": "content_moqqvjtf_l54u87",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "douyin",
+      "platformName": "抖音",
+      "accountId": "account_douyin_main",
+      "title": "换个场景看斯凯奇风衣，比硬推更容易种草",
+      "publishTime": "2026-05-04T13:56:59.652Z",
+      "status": "待发布",
+      "source": "发布中心手动创建",
+      "progress": 0,
+      "errorMessage": "",
+      "retryCount": 0,
+      "screenshot": "",
+      "suspended": null,
+      "createdAt": "2026-05-04T12:56:59.656Z"
+    },
+    {
+      "id": "task_mor7eryg_41nl0o",
+      "contentId": "content_moqqvjtf_l54u87",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "xiaohongshu",
+      "platformName": "小红书",
+      "accountId": "account_xiaohongshu_main",
+      "title": "换个场景看斯凯奇风衣，比硬推更容易种草",
+      "publishTime": "2026-05-04T13:56:59.652Z",
+      "status": "等待登录",
+      "source": "发布中心手动创建",
+      "progress": 20,
+      "errorMessage": "该平台需要先完成人工网页登录，任务已挂起。",
+      "retryCount": 0,
+      "screenshot": "",
+      "suspended": {
+        "type": "login_required",
+        "reason": "任务创建时账号未登录",
+        "platformName": "小红书",
+        "accountId": "account_xiaohongshu_main",
+        "accountName": "LumiCare 官方运营号",
+        "loginUrl": "https://creator.xiaohongshu.com/",
+        "detectedAt": "2026-05-04T12:56:59.656Z",
+        "resumeAfterLogin": true,
+        "operatorAction": "请在打开的网页登录页完成人工登录，然后回到发布中心点击“我已登录并继续”。"
+      },
+      "createdAt": "2026-05-04T12:56:59.656Z"
+    },
+    {
+      "id": "task_moqqwepa_01abav",
+      "contentId": "content_moqqvz9h_3rjh84",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "douyin",
+      "platformName": "抖音",
+      "accountId": "account_douyin_main",
+      "title": "斯凯奇风衣适合谁？3 个场景说清楚",
+      "publishTime": null,
+      "status": "待发布",
+      "source": "AI生成中心自动流入",
+      "progress": 0,
+      "errorMessage": "",
+      "retryCount": 0,
+      "screenshot": "",
+      "suspended": null,
+      "createdAt": "2026-05-04T05:14:48.814Z"
+    },
+    {
+      "id": "task_moqqwepa_cmbqwl",
+      "contentId": "content_moqqvjtf_l54u87",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "xiaohongshu",
+      "platformName": "小红书",
+      "accountId": "account_xiaohongshu_main",
+      "title": "换个场景看斯凯奇风衣，比硬推更容易种草",
+      "publishTime": null,
+      "status": "等待登录",
+      "source": "AI生成中心自动流入",
+      "progress": 20,
+      "errorMessage": "内容已审核通过，但该平台仍需人工登录。",
+      "retryCount": 0,
+      "screenshot": "",
+      "suspended": {
+        "type": "login_required",
+        "reason": "内容已审核通过，但该平台仍需人工登录。",
+        "platformName": "小红书",
+        "accountId": "account_xiaohongshu_main",
+        "accountName": "LumiCare 官方运营号",
+        "loginUrl": "https://creator.xiaohongshu.com/",
+        "detectedAt": "2026-05-04T12:56:50.325Z",
+        "resumeAfterLogin": true,
+        "operatorAction": "请在打开的网页登录页完成人工登录，然后回到发布中心点击“我已登录并继续”。"
+      },
+      "createdAt": "2026-05-04T05:14:48.814Z"
+    },
+    {
+      "id": "task_moqn6vdo_yxvo84",
+      "contentId": "content_moqn6fxo_aca4gi",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "douyin",
+      "platformName": "抖音",
+      "accountId": "account_douyin_main",
+      "title": "斯凯奇风衣适合谁？3 个场景说清楚",
+      "publishTime": null,
+      "status": "待发布",
+      "source": "AI生成中心自动流入",
+      "progress": 0,
+      "errorMessage": "",
+      "retryCount": 0,
+      "screenshot": "",
+      "suspended": null,
+      "createdAt": "2026-05-04T03:30:58.524Z"
+    },
+    {
+      "id": "task_moqn6vdn_puu9s2",
+      "contentId": "content_moqn60hq_moam61",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "xiaohongshu",
+      "platformName": "小红书",
+      "accountId": "account_xiaohongshu_main",
+      "title": "换个场景看斯凯奇风衣，比硬推更容易种草",
+      "publishTime": null,
+      "status": "等待登录",
+      "source": "AI生成中心自动流入",
+      "progress": 20,
+      "errorMessage": "内容已审核通过，但该平台仍需人工登录。",
+      "retryCount": 0,
+      "screenshot": "",
+      "suspended": {
+        "type": "login_required",
+        "reason": "内容已审核通过，但该平台仍需人工登录。",
+        "platformName": "小红书",
+        "accountId": "account_xiaohongshu_main",
+        "accountName": "LumiCare 官方运营号",
+        "loginUrl": "https://creator.xiaohongshu.com/",
+        "detectedAt": "2026-05-04T05:13:46.249Z",
+        "resumeAfterLogin": true,
+        "operatorAction": "请在打开的网页登录页完成人工登录，然后回到发布中心点击“我已登录并继续”。"
+      },
+      "createdAt": "2026-05-04T03:30:58.523Z"
+    },
+    {
+      "id": "task_moqmoq9i_9r3bc3",
+      "contentId": "content_moqmoatl_21vhwc",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "shipinhao",
+      "platformName": "视频号",
+      "accountId": "account_shipinhao_main",
+      "title": "LumiCare 斯凯奇风衣产品介绍",
+      "publishTime": null,
+      "status": "待发布",
+      "source": "AI生成中心自动流入",
+      "progress": 0,
+      "errorMessage": "",
+      "retryCount": 0,
+      "screenshot": "",
+      "suspended": null,
+      "createdAt": "2026-05-04T03:16:52.086Z"
+    },
+    {
+      "id": "task_moqmoq9i_ml2jzm",
+      "contentId": "content_moqmnvdn_dxf9z0",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "kuaishou",
+      "platformName": "快手",
+      "accountId": "account_kuaishou_main",
+      "title": "斯凯奇风衣，日常用着顺手才是真的",
+      "publishTime": null,
+      "status": "待发布",
+      "source": "AI生成中心自动流入",
+      "progress": 0,
+      "errorMessage": "",
+      "retryCount": 0,
+      "screenshot": "",
+      "suspended": null,
+      "createdAt": "2026-05-04T03:16:52.086Z"
+    },
+    {
+      "id": "task_moqmoq9i_xego27",
+      "contentId": "content_moqmnfxy_zkf03g",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "douyin",
+      "platformName": "抖音",
+      "accountId": "account_douyin_main",
+      "title": "斯凯奇风衣适合谁？3 个场景说清楚",
+      "publishTime": null,
+      "status": "待发布",
+      "source": "AI生成中心自动流入",
+      "progress": 0,
+      "errorMessage": "",
+      "retryCount": 0,
+      "screenshot": "",
+      "suspended": null,
+      "createdAt": "2026-05-04T03:16:52.086Z"
+    },
+    {
+      "id": "task_moqmoq9i_84hr8n",
+      "contentId": "content_moqmn0ia_qsb79v",
+      "productId": "prod_moqmmajk_78n53w",
+      "platform": "xiaohongshu",
+      "platformName": "小红书",
+      "accountId": "account_xiaohongshu_main",
+      "title": "换个场景看斯凯奇风衣，比硬推更容易种草",
+      "publishTime": null,
+      "status": "等待登录",
+      "source": "AI生成中心自动流入",
+      "progress": 20,
+      "errorMessage": "内容已审核通过，但该平台仍需人工登录。",
+      "retryCount": 0,
+      "screenshot": "",
+      "suspended": {
+        "type": "login_required",
+        "reason": "内容已审核通过，但该平台仍需人工登录。",
+        "platformName": "小红书",
+        "accountId": "account_xiaohongshu_main",
+        "accountName": "LumiCare 官方运营号",
+        "loginUrl": "https://creator.xiaohongshu.com/",
+        "detectedAt": "2026-05-04T05:13:47.828Z",
+        "resumeAfterLogin": true,
+        "operatorAction": "请在打开的网页登录页完成人工登录，然后回到发布中心点击“我已登录并继续”。"
+      },
+      "createdAt": "2026-05-04T03:16:52.086Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "log_morfhwtf_3usrd3",
+      "taskId": "task_morfhwtf_j17xp0",
+      "level": "info",
+      "message": "生成结果已自动进入发布中心，等待审核通过后才会继续发布。",
+      "createdAt": "2026-05-04T16:43:22.851Z"
+    },
+    {
+      "id": "log_morfhwtf_1cjw3c",
+      "taskId": "task_morfhwtf_hrnxbb",
+      "level": "info",
+      "message": "生成结果已自动进入发布中心，等待审核通过后才会继续发布。",
+      "createdAt": "2026-05-04T16:43:22.851Z"
+    },
+    {
+      "id": "log_mor7eryg_45odio",
+      "taskId": "task_mor7eryg_8s8f6w",
+      "level": "info",
+      "message": "今日头条任务已进入待发布队列。",
+      "createdAt": "2026-05-04T12:56:59.656Z"
+    },
+    {
+      "id": "log_mor7eryg_jmuc1n",
+      "taskId": "task_mor7eryg_1yg5o6",
+      "level": "info",
+      "message": "百家号任务已进入待发布队列。",
+      "createdAt": "2026-05-04T12:56:59.656Z"
+    },
+    {
+      "id": "log_mor7eryg_oeqfrk",
+      "taskId": "task_mor7eryg_uiodkl",
+      "level": "info",
+      "message": "TikTok任务已进入待发布队列。",
+      "createdAt": "2026-05-04T12:56:59.656Z"
+    },
+    {
+      "id": "log_mor7eryg_1vktom",
+      "taskId": "task_mor7eryg_tjjjar",
+      "level": "info",
+      "message": "Bilibili任务已进入待发布队列。",
+      "createdAt": "2026-05-04T12:56:59.656Z"
+    },
+    {
+      "id": "log_mor7eryg_cxruoj",
+      "taskId": "task_mor7eryg_zu5ohg",
+      "level": "info",
+      "message": "视频号任务已进入待发布队列。",
+      "createdAt": "2026-05-04T12:56:59.656Z"
+    },
+    {
+      "id": "log_mor7eryg_mc9rxm",
+      "taskId": "task_mor7eryg_hxwokv",
+      "level": "info",
+      "message": "快手任务已进入待发布队列。",
+      "createdAt": "2026-05-04T12:56:59.656Z"
+    },
+    {
+      "id": "log_mor7eryg_emjev7",
+      "taskId": "task_mor7eryg_5lce05",
+      "level": "info",
+      "message": "抖音任务已进入待发布队列。",
+      "createdAt": "2026-05-04T12:56:59.656Z"
+    },
+    {
+      "id": "log_mor7eryg_9gu9vc",
+      "taskId": "task_mor7eryg_41nl0o",
+      "level": "warning",
+      "message": "该平台需要先完成人工网页登录，任务已挂起。",
+      "createdAt": "2026-05-04T12:56:59.656Z"
+    },
+    {
+      "id": "log_mor7ekr9_3rfwjn",
+      "taskId": "content_moqqvjtf_l54u87",
+      "level": "success",
+      "message": "小红书内容已通过：换个场景看斯凯奇风衣，比硬推更容易种草",
+      "createdAt": "2026-05-04T12:56:50.325Z"
+    },
+    {
+      "id": "log_mor7ek0o_jly1jw",
+      "taskId": "content_moqqvz9h_3rjh84",
+      "level": "success",
+      "message": "抖音内容已通过：斯凯奇风衣适合谁？3 个场景说清楚",
+      "createdAt": "2026-05-04T12:56:49.368Z"
+    },
+    {
+      "id": "log_mor7ejy0_9mgvkx",
+      "taskId": "content_moqqvz9h_3rjh84",
+      "level": "success",
+      "message": "抖音内容已通过：斯凯奇风衣适合谁？3 个场景说清楚",
+      "createdAt": "2026-05-04T12:56:49.272Z"
+    },
+    {
+      "id": "log_mor7ejy0_jp5ofl",
+      "taskId": "task_moqqwepa_01abav",
+      "level": "success",
+      "message": "抖音内容审核通过，任务已进入待发布。",
+      "createdAt": "2026-05-04T12:56:49.272Z"
+    },
+    {
+      "id": "log_moqqwepb_pwkd1x",
+      "taskId": "task_moqqwepa_01abav",
+      "level": "info",
+      "message": "生成结果已自动进入发布中心，等待审核通过后才会继续发布。",
+      "createdAt": "2026-05-04T05:14:48.815Z"
+    },
+    {
+      "id": "log_moqqwepa_umynl5",
+      "taskId": "task_moqqwepa_cmbqwl",
+      "level": "info",
+      "message": "生成结果已自动进入发布中心，等待审核通过后才会继续发布。",
+      "createdAt": "2026-05-04T05:14:48.814Z"
+    },
+    {
+      "id": "log_moqqv477_1w4jbr",
+      "taskId": "content_moqmn0ia_qsb79v",
+      "level": "success",
+      "message": "小红书内容已通过：换个场景看斯凯奇风衣，比硬推更容易种草",
+      "createdAt": "2026-05-04T05:13:48.547Z"
+    },
+    {
+      "id": "log_moqqv3n8_v1rlu2",
+      "taskId": "content_moqmn0ia_qsb79v",
+      "level": "success",
+      "message": "小红书内容已通过：换个场景看斯凯奇风衣，比硬推更容易种草",
+      "createdAt": "2026-05-04T05:13:47.828Z"
+    },
+    {
+      "id": "log_moqqv3de_eo7s9p",
+      "taskId": "content_moqmnfxy_zkf03g",
+      "level": "success",
+      "message": "抖音内容已通过：斯凯奇风衣适合谁？3 个场景说清楚",
+      "createdAt": "2026-05-04T05:13:47.474Z"
+    },
+    {
+      "id": "log_moqqv3de_ecaims",
+      "taskId": "task_moqmoq9i_xego27",
+      "level": "success",
+      "message": "抖音内容审核通过，任务已进入待发布。",
+      "createdAt": "2026-05-04T05:13:47.474Z"
+    },
+    {
+      "id": "log_moqqv347_rk7lob",
+      "taskId": "content_moqmnvdn_dxf9z0",
+      "level": "success",
+      "message": "快手内容已通过：斯凯奇风衣，日常用着顺手才是真的",
+      "createdAt": "2026-05-04T05:13:47.143Z"
+    },
+    {
+      "id": "log_moqqv347_e08d97",
+      "taskId": "task_moqmoq9i_ml2jzm",
+      "level": "success",
+      "message": "快手内容审核通过，任务已进入待发布。",
+      "createdAt": "2026-05-04T05:13:47.143Z"
+    },
+    {
+      "id": "log_moqqv2q2_1bawbz",
+      "taskId": "content_moqmoatl_21vhwc",
+      "level": "success",
+      "message": "视频号内容已通过：LumiCare 斯凯奇风衣产品介绍",
+      "createdAt": "2026-05-04T05:13:46.634Z"
+    },
+    {
+      "id": "log_moqqv2q2_f9k8jg",
+      "taskId": "task_moqmoq9i_9r3bc3",
+      "level": "success",
+      "message": "视频号内容审核通过，任务已进入待发布。",
+      "createdAt": "2026-05-04T05:13:46.634Z"
+    },
+    {
+      "id": "log_moqqv2fd_ku4kac",
+      "taskId": "content_moqn60hq_moam61",
+      "level": "success",
+      "message": "小红书内容已通过：换个场景看斯凯奇风衣，比硬推更容易种草",
+      "createdAt": "2026-05-04T05:13:46.249Z"
+    },
+    {
+      "id": "log_moqqv1zv_vbcgw2",
+      "taskId": "content_moqn6fxo_aca4gi",
+      "level": "success",
+      "message": "抖音内容已通过：斯凯奇风衣适合谁？3 个场景说清楚",
+      "createdAt": "2026-05-04T05:13:45.691Z"
+    },
+    {
+      "id": "log_moqqv1sc_awmc3e",
+      "taskId": "content_moqn6fxo_aca4gi",
+      "level": "success",
+      "message": "抖音内容已通过：斯凯奇风衣适合谁？3 个场景说清楚",
+      "createdAt": "2026-05-04T05:13:45.420Z"
+    },
+    {
+      "id": "log_moqqv1ji_ivt8nt",
+      "taskId": "content_moqn6fxo_aca4gi",
+      "level": "success",
+      "message": "抖音内容已通过：斯凯奇风衣适合谁？3 个场景说清楚",
+      "createdAt": "2026-05-04T05:13:45.102Z"
+    },
+    {
+      "id": "log_moqqv1ji_7yzsly",
+      "taskId": "task_moqn6vdo_yxvo84",
+      "level": "success",
+      "message": "抖音内容审核通过，任务已进入待发布。",
+      "createdAt": "2026-05-04T05:13:45.102Z"
+    },
+    {
+      "id": "log_moqn6vdo_cpa1oi",
+      "taskId": "task_moqn6vdo_yxvo84",
+      "level": "info",
+      "message": "生成结果已自动进入发布中心，等待审核通过后才会继续发布。",
+      "createdAt": "2026-05-04T03:30:58.524Z"
+    },
+    {
+      "id": "log_moqn6vdn_puiat2",
+      "taskId": "task_moqn6vdn_puu9s2",
+      "level": "info",
+      "message": "生成结果已自动进入发布中心，等待审核通过后才会继续发布。",
+      "createdAt": "2026-05-04T03:30:58.523Z"
+    },
+    {
+      "id": "log_moqmoq9i_1vhoil",
+      "taskId": "task_moqmoq9i_9r3bc3",
+      "level": "info",
+      "message": "生成结果已自动进入发布中心，等待审核通过后才会继续发布。",
+      "createdAt": "2026-05-04T03:16:52.086Z"
+    },
+    {
+      "id": "log_moqmoq9i_xwlflt",
+      "taskId": "task_moqmoq9i_ml2jzm",
+      "level": "info",
+      "message": "生成结果已自动进入发布中心，等待审核通过后才会继续发布。",
+      "createdAt": "2026-05-04T03:16:52.086Z"
+    },
+    {
+      "id": "log_moqmoq9i_bou31h",
+      "taskId": "task_moqmoq9i_xego27",
+      "level": "info",
+      "message": "生成结果已自动进入发布中心，等待审核通过后才会继续发布。",
+      "createdAt": "2026-05-04T03:16:52.086Z"
+    },
+    {
+      "id": "log_moqmoq9i_ror9bt",
+      "taskId": "task_moqmoq9i_84hr8n",
+      "level": "info",
+      "message": "生成结果已自动进入发布中心，等待审核通过后才会继续发布。",
+      "createdAt": "2026-05-04T03:16:52.086Z"
+    }
+  ],
+  "metrics": {
+    "today": {
+      "pendingReview": 0,
+      "pendingPublish": 0,
+      "publishingTasks": 0,
+      "contentPassRate": 0,
+      "exposure": 0,
+      "interactions": 0,
+      "clicks": 0,
+      "conversionRate": 0
+    },
+    "platformStats": [
+      {
+        "platform": "xiaohongshu",
+        "platformName": "小红书",
+        "exposure": 0,
+        "interactions": 0,
+        "clicks": 0,
+        "conversionRate": 0
+      },
+      {
+        "platform": "douyin",
+        "platformName": "抖音",
+        "exposure": 0,
+        "interactions": 0,
+        "clicks": 0,
+        "conversionRate": 0
+      },
+      {
+        "platform": "kuaishou",
+        "platformName": "快手",
+        "exposure": 0,
+        "interactions": 0,
+        "clicks": 0,
+        "conversionRate": 0
+      },
+      {
+        "platform": "shipinhao",
+        "platformName": "视频号",
+        "exposure": 0,
+        "interactions": 0,
+        "clicks": 0,
+        "conversionRate": 0
+      },
+      {
+        "platform": "bilibili",
+        "platformName": "Bilibili",
+        "exposure": 0,
+        "interactions": 0,
+        "clicks": 0,
+        "conversionRate": 0
+      },
+      {
+        "platform": "tiktok",
+        "platformName": "TikTok",
+        "exposure": 0,
+        "interactions": 0,
+        "clicks": 0,
+        "conversionRate": 0
+      },
+      {
+        "platform": "baijiahao",
+        "platformName": "百家号",
+        "exposure": 0,
+        "interactions": 0,
+        "clicks": 0,
+        "conversionRate": 0
+      },
+      {
+        "platform": "toutiao",
+        "platformName": "今日头条",
+        "exposure": 0,
+        "interactions": 0,
+        "clicks": 0,
+        "conversionRate": 0
+      }
+    ],
+    "manualEntries": [],
+    "chart": []
+  },
+  "settings": {
+    "modelSelections": {
+      "text": "ai_gpt55_text",
+      "image": "ai_gpt_image2",
+      "video": "ai_veo31_video"
+    },
+    "ai": [
+      {
+        "id": "ai_gpt55_text",
+        "provider": "OpenAI-Compatible",
+        "sharedApiGroup": "openai_compatible",
+        "type": "text",
+        "displayName": "GPT 5.5 文本模型",
+        "apiBaseUrl": "http://stable.gptbest.vip:9088",
+        "endpointPath": "/v1/chat/completions",
+        "modelName": "gpt-5.5",
+        "fallbackModelName": "gpt-5.5-mini",
+        "temperature": 0.72,
+        "maxTokens": 1800,
+        "thinkingEnabled": false,
+        "enabled": true,
+        "apiKeySaved": true,
+        "officialDocUrl": "",
+        "officialDoc": {
+          "fileName": "gpt-chat-doc.md",
+          "localPath": "data/model-docs/ai_gpt55_text/gpt-chat-doc.md",
+          "uploadedAt": "2026-05-01T01:00:00.000Z",
+          "note": "来自一站式 AI 文档，用于聊天模型请求参数参考。"
+        },
+        "paramsNotes": "默认文本模型。接口为 /v1/chat/completions，使用 messages、temperature、max_tokens 和 JSON 输出。",
+        "transparentBackground": false,
+        "watermark": false
+      },
+      {
+        "id": "ai_deepseek_text",
+        "provider": "DeepSeek",
+        "type": "text",
+        "displayName": "DeepSeek 文案模型",
+        "apiBaseUrl": "https://api.deepseek.com",
+        "endpointPath": "/chat/completions",
+        "modelName": "deepseek-chat",
+        "fallbackModelName": "deepseek-reasoner",
+        "temperature": 0.72,
+        "maxTokens": 1800,
+        "thinkingEnabled": false,
+        "enabled": true,
+        "apiKeySaved": false,
+        "officialDocUrl": "https://api-docs.deepseek.com/",
+        "officialDoc": null,
+        "paramsNotes": "优先用于中文图文文案和平台差异化标题。"
+      },
+      {
+        "id": "ai_gpt_image2",
+        "provider": "OpenAI-Compatible",
+        "sharedApiGroup": "openai_compatible",
+        "type": "image",
+        "displayName": "GPT Image 2",
+        "apiBaseUrl": "http://stable.gptbest.vip:9088",
+        "endpointPath": "/v1/images/generations",
+        "modelName": "gpt-image-2",
+        "fallbackModelName": "",
+        "size": "1024x1024",
+        "responseFormat": "url",
+        "outputFormat": "png",
+        "transparentBackground": false,
+        "enabled": true,
+        "apiKeySaved": true,
+        "officialDocUrl": "",
+        "officialDoc": {
+          "fileName": "gpt-image2-reference.md",
+          "localPath": "data/model-docs/ai_gpt_image2/gpt-image2-reference.md",
+          "uploadedAt": "2026-05-01T01:00:00.000Z",
+          "note": "参照本机 GPT Image2 生图软件项目整理。"
+        },
+        "paramsNotes": "用于图文封面、种草图和内容卡片。"
+      },
+      {
+        "id": "ai_veo31_video",
+        "provider": "OpenAI-Compatible",
+        "sharedApiGroup": "openai_compatible",
+        "type": "video",
+        "displayName": "Veo 3.1 视频模型",
+        "apiBaseUrl": "http://stable.gptbest.vip:9088",
+        "submitPath": "/v2/videos/generations",
+        "statusPath": "/v2/videos/generations/:task_id",
+        "modelName": "veo3.1",
+        "duration": 5,
+        "aspectRatio": "16:9",
+        "resolution": "780P",
+        "watermark": false,
+        "enabled": true,
+        "apiKeySaved": true,
+        "officialDocUrl": "",
+        "officialDoc": {
+          "fileName": "unified-generation-doc.md",
+          "localPath": "data/model-docs/ai_veo31_video/unified-generation-doc.md",
+          "uploadedAt": "2026-05-01T01:00:00.000Z",
+          "note": "来自一站式 AI 文档，用于视频生成提交与轮询参数参考。"
+        },
+        "paramsNotes": "提交接口 /v2/videos/generations，返回 task_id；轮询 /v2/videos/generations/:task_id。默认模型 veo3.1。"
+      }
+    ],
+    "publishing": {
+      "requireHumanReview": true,
+      "minDelaySeconds": 8,
+      "maxRetry": 2,
+      "xiaohongshuLoginManual": true
+    },
+    "dataConnections": {
+      "active": "local_json",
+      "connections": [
+        {
+          "id": "local_json",
+          "name": "本地 JSON 文件",
+          "type": "local_json",
+          "enabled": true,
+          "status": "connected",
+          "description": "默认开发模式，数据写入 data/store.json，密钥写入 data/secrets.local.json。",
+          "config": {
+            "storePath": "data/store.json",
+            "secretsPath": "data/secrets.local.json",
+            "generatedAssetsPath": "data/generated-assets",
+            "localAssetsPath": "data/assets",
+            "modelDocsPath": "data/model-docs"
+          }
+        },
+        {
+          "id": "postgres_primary",
+          "name": "PostgreSQL 主库",
+          "type": "postgres",
+          "enabled": false,
+          "status": "not_configured",
+          "description": "企业部署模式，保存产品、内容、审核、任务和日志。",
+          "config": {
+            "connectionString": "",
+            "ssl": true,
+            "poolMin": 1,
+            "poolMax": 8
+          }
+        },
+        {
+          "id": "object_storage",
+          "name": "S3 / MinIO 素材存储",
+          "type": "object_storage",
+          "enabled": false,
+          "status": "not_configured",
+          "description": "企业素材、生成封面、失败截图和发布凭证的对象存储。",
+          "config": {
+            "endpoint": "",
+            "bucket": "",
+            "region": "auto",
+            "accessKeySaved": false
+          }
+        }
+      ]
+    }
+  }
+}

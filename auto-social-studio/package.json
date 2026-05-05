@@ -1,0 +1,18 @@
+{
+  "name": "auto-social-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "企业智能内容生成与多平台发布工作台",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "smoke": "node scripts/smoke-test.js"
+  },
+  "optionalDependencies": {
+    "playwright": "^1.56.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,351 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]: A
+        - generic [ref=e6]:
+          - strong [ref=e7]: Auto Social Studio
+          - text: 企业内容发布台
+      - navigation "主导航" [ref=e8]:
+        - button "⌁ 今日工作台" [ref=e9] [cursor=pointer]:
+          - generic [ref=e10]: ⌁
+          - generic [ref=e11]: 今日工作台
+        - button "▣ 产品素材库" [ref=e12] [cursor=pointer]:
+          - generic [ref=e13]: ▣
+          - generic [ref=e14]: 产品素材库
+        - button "✎ 内容提示词库" [ref=e15] [cursor=pointer]:
+          - generic [ref=e16]: ✎
+          - generic [ref=e17]: 内容提示词库
+        - button "✦ AI 生成中心" [active] [ref=e18] [cursor=pointer]:
+          - generic [ref=e19]: ✦
+          - generic [ref=e20]: AI 生成中心
+        - button "✓ 审核队列 2" [ref=e21] [cursor=pointer]:
+          - generic [ref=e22]: ✓
+          - generic [ref=e23]: 审核队列
+          - emphasis [ref=e24]: "2"
+        - button "↗ 发布中心" [ref=e25] [cursor=pointer]:
+          - generic [ref=e26]: ↗
+          - generic [ref=e27]: 发布中心
+        - button "∿ 数据看板" [ref=e28] [cursor=pointer]:
+          - generic [ref=e29]: ∿
+          - generic [ref=e30]: 数据看板
+        - button "⚙ 系统设置" [ref=e31] [cursor=pointer]:
+          - generic [ref=e32]: ⚙
+          - generic [ref=e33]: 系统设置
+      - generic [ref=e34]:
+        - heading "套餐与用量" [level=3] [ref=e35]
+        - generic [ref=e37]:
+          - generic [ref=e38]: AI 生成点数
+          - generic [ref=e39]: 12,450 / 30,000
+        - generic [ref=e43]:
+          - generic [ref=e44]: 本月发布数
+          - generic [ref=e45]: 320 / 1,000
+        - generic [ref=e49]:
+          - generic [ref=e50]: 存储空间
+          - generic [ref=e51]: 238 / 1,024 GB
+        - button "查看详情" [ref=e54] [cursor=pointer]
+    - main [ref=e55]:
+      - generic [ref=e56]:
+        - combobox "选择团队" [ref=e59]:
+          - option "品牌运营部" [selected]
+        - generic [ref=e60]:
+          - button "铃 12" [ref=e61] [cursor=pointer]:
+            - text: 铃
+            - generic [ref=e62]: "12"
+          - button "?" [ref=e63] [cursor=pointer]
+          - button "⚙" [ref=e64] [cursor=pointer]
+          - generic [ref=e65]:
+            - generic [ref=e66]: 张
+            - generic [ref=e67]:
+              - strong [ref=e68]: 张晓安
+              - generic [ref=e69]: 运营专员
+      - generic [ref=e337]:
+        - generic [ref=e339]:
+          - heading "AI 生成中心" [level=1] [ref=e340]
+          - paragraph [ref=e341]: 选择产品和平台后生成内容；结果会自动出现在发布中心的“待审核”任务区域。
+        - generic [ref=e342]:
+          - generic [ref=e343]:
+            - generic [ref=e344]:
+              - heading "生成设置" [level=2] [ref=e345]
+              - generic [ref=e346]: 1 个素材可用于生成
+            - generic [ref=e347]:
+              - generic [ref=e348]:
+                - text: 选择产品
+                - combobox "选择产品" [ref=e349]:
+                  - option "斯凯奇风衣" [selected]
+              - generic [ref=e350]:
+                - text: 文本模型
+                - combobox "文本模型" [ref=e351]:
+                  - option "GPT 5.5 文本模型" [selected]
+                  - option "DeepSeek 文案模型"
+              - generic [ref=e352]:
+                - text: 图片模型
+                - combobox "图片模型" [ref=e353]:
+                  - option "GPT Image 2" [selected]
+              - generic [ref=e354]:
+                - text: 视频模型
+                - combobox "视频模型" [ref=e355]:
+                  - option "Veo 3.1 视频模型" [selected]
+              - generic [ref=e356]:
+                - generic [ref=e357]: 选择平台（可多选）
+                - generic [ref=e358]:
+                  - generic [ref=e359]:
+                    - checkbox "小红书" [checked] [ref=e360]
+                    - text: 小红书
+                  - generic [ref=e361]:
+                    - checkbox "抖音" [checked] [ref=e362]
+                    - text: 抖音
+                  - generic [ref=e363]:
+                    - checkbox "快手" [ref=e364]
+                    - text: 快手
+                  - generic [ref=e365]:
+                    - checkbox "视频号" [ref=e366]
+                    - text: 视频号
+                  - generic [ref=e367]:
+                    - checkbox "Bilibili" [ref=e368]
+                    - text: Bilibili
+                  - generic [ref=e369]:
+                    - checkbox "TikTok" [ref=e370]
+                    - text: TikTok
+                  - generic [ref=e371]:
+                    - checkbox "百家号" [ref=e372]
+                    - text: 百家号
+                  - generic [ref=e373]:
+                    - checkbox "今日头条" [ref=e374]
+                    - text: 今日头条
+              - generic [ref=e375]:
+                - text: 内容风格
+                - combobox "内容风格" [ref=e376]:
+                  - option "专业种草" [selected]
+                  - option "真实测评"
+                  - option "促销转化"
+                  - option "品牌介绍"
+              - generic [ref=e377]:
+                - generic [ref=e378]: 内容类型
+                - generic [ref=e379]:
+                  - generic [ref=e380]:
+                    - checkbox "图文笔记" [checked] [ref=e381]
+                    - text: 图文笔记
+                  - generic [ref=e382]:
+                    - checkbox "短视频脚本" [checked] [ref=e383]
+                    - text: 短视频脚本
+                  - generic [ref=e384]:
+                    - checkbox "图文卡片" [checked] [ref=e385]
+                    - text: 图文卡片
+                  - generic [ref=e386]:
+                    - checkbox "直播脚本" [ref=e387]
+                    - text: 直播脚本
+              - generic [ref=e388]:
+                - text: 活动说明
+                - textbox "活动说明" [ref=e389]:
+                  - /placeholder: 可填写活动价、促销节点、库存限制等
+              - generic [ref=e390]:
+                - text: 额外要求
+                - textbox "额外要求" [ref=e391]:
+                  - /placeholder: 比如语气更克制、避开某些词、强调某个卖点
+              - generic [ref=e392]:
+                - checkbox "调用图片模型生成封面/图文卡片" [checked] [ref=e393]
+                - text: 调用图片模型生成封面/图文卡片
+              - generic [ref=e394]:
+                - checkbox "提交视频模型任务（Veo 3.1）" [ref=e395]
+                - text: 提交视频模型任务（Veo 3.1）
+              - group [ref=e396]:
+                - generic "生成链路说明" [ref=e397]
+              - button "生成内容并创建发布任务" [ref=e398] [cursor=pointer]
+          - generic [ref=e399]:
+            - heading "生成结果" [level=2] [ref=e401]
+            - generic [ref=e402]:
+              - article [ref=e403] [cursor=pointer]:
+                - generic [ref=e404]:
+                  - generic [ref=e405]:
+                    - generic [ref=e406]: 素材参考
+                    - img "素材参考" [ref=e407]
+                  - generic [ref=e408]:
+                    - generic [ref=e409]: 生成结果
+                    - img "封面" [ref=e410]
+                - generic [ref=e411]:
+                  - generic [ref=e412]: 小红书
+                  - generic [ref=e413]: 风险 低
+                  - generic [ref=e414]: 发布中心：待审核
+                  - heading "换个场景看斯凯奇风衣，比硬推更容易种草" [level=3] [ref=e415]
+                  - paragraph [ref=e416]: 最近在整理风衣清单，这款斯凯奇风衣比较适合通勤族。 我会先看三个点：防风。目前参考价格 888，如果你也在找同类产品，可以先从使用场景和真实体验判断。 发布前提示：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；用户画像：女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。；内容风格：种草笔记、清单、测评、场景化标题。；标题规则：疑问句、强共鸣、生活场景，控制夸张词。；发布建议：保留真实试用感，图片要清爽，正文分段短。；客户提示：强调真实使用体验、图片质感和使用前后场景，不要像硬广。
+                  - generic [ref=e417]:
+                    - generic [ref=e418]: "#风衣"
+                    - generic [ref=e419]: "#真实测评"
+                    - generic [ref=e420]: "#种草笔记"
+                    - generic [ref=e421]: "#通勤好物"
+                  - text: 文本模型：本地模板；图片：素材库图文卡片
+                  - generic [ref=e422]:
+                    - button "编辑内容" [ref=e423]
+                    - button "通过审核" [ref=e424]
+                    - button "去发布中心" [ref=e425]
+              - article [ref=e426] [cursor=pointer]:
+                - generic [ref=e427]:
+                  - generic [ref=e428]:
+                    - generic [ref=e429]: 素材参考
+                    - img "素材参考" [ref=e430]
+                  - generic [ref=e431]:
+                    - generic [ref=e432]: 生成结果
+                    - img "封面" [ref=e433]
+                - generic [ref=e434]:
+                  - generic [ref=e435]: 抖音
+                  - generic [ref=e436]: 风险 低
+                  - generic [ref=e437]: 发布中心：待审核
+                  - heading "斯凯奇风衣适合谁？3 个场景说清楚" [level=3] [ref=e438]
+                  - paragraph [ref=e439]: 斯凯奇风衣：如果你正在找一款风衣，先看这 3 点：防风。适合通勤族，参考价格 888。发布时重点放在开头钩子、画面动作和真实演示，避免夸张承诺。
+                  - generic [ref=e440]:
+                    - generic [ref=e441]: "#风衣"
+                    - generic [ref=e442]: "#好物测评"
+                    - generic [ref=e443]: "#产品推荐"
+                    - generic [ref=e444]: "#专业种草"
+                    - generic [ref=e445]: "#短视频脚本"
+                    - generic [ref=e446]: "#强钩子"
+                    - generic [ref=e447]: "#转化"
+                  - text: 文本模型：本地模板；图片：素材库图文卡片
+                  - generic [ref=e448]:
+                    - button "编辑内容" [ref=e449]
+                    - button "通过审核" [ref=e450]
+                    - button "去发布中心" [ref=e451]
+              - article [ref=e452] [cursor=pointer]:
+                - generic [ref=e453]:
+                  - generic [ref=e454]:
+                    - generic [ref=e455]: 素材参考
+                    - img "素材参考" [ref=e456]
+                  - generic [ref=e457]:
+                    - generic [ref=e458]: 生成结果
+                    - img "封面" [ref=e459]
+                - generic [ref=e460]:
+                  - generic [ref=e461]: 小红书
+                  - generic [ref=e462]: 风险 低
+                  - generic [ref=e463]: 发布中心：等待登录
+                  - heading "换个场景看斯凯奇风衣，比硬推更容易种草" [level=3] [ref=e464]
+                  - paragraph [ref=e465]: 最近在整理风衣清单，这款斯凯奇风衣比较适合通勤族。 我会先看三个点：防风。目前参考价格 888，如果你也在找同类产品，可以先从使用场景和真实体验判断。 发布前提示：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；用户画像：女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。；内容风格：种草笔记、清单、测评、场景化标题。；标题规则：疑问句、强共鸣、生活场景，控制夸张词。；发布建议：保留真实试用感，图片要清爽，正文分段短。；客户提示：强调真实使用体验、图片质感和使用前后场景，不要像硬广。
+                  - generic [ref=e466]:
+                    - generic [ref=e467]: "#风衣"
+                    - generic [ref=e468]: "#真实测评"
+                    - generic [ref=e469]: "#种草笔记"
+                    - generic [ref=e470]: "#通勤好物"
+                  - text: 文本模型：本地模板；图片：素材库图文卡片
+                  - generic [ref=e471]:
+                    - button "编辑内容" [ref=e472]
+                    - button "执行发布" [ref=e473]
+              - article [ref=e474] [cursor=pointer]:
+                - generic [ref=e475]:
+                  - generic [ref=e476]:
+                    - generic [ref=e477]: 素材参考
+                    - img "素材参考" [ref=e478]
+                  - generic [ref=e479]:
+                    - generic [ref=e480]: 生成结果
+                    - img "封面" [ref=e481]
+                - generic [ref=e482]:
+                  - generic [ref=e483]: 抖音
+                  - generic [ref=e484]: 风险 低
+                  - generic [ref=e485]: 发布中心：待发布
+                  - heading "斯凯奇风衣适合谁？3 个场景说清楚" [level=3] [ref=e486]
+                  - paragraph [ref=e487]: 斯凯奇风衣：如果你正在找一款风衣，先看这 3 点：防风。适合通勤族，参考价格 888。发布时重点放在开头钩子、画面动作和真实演示，避免夸张承诺。
+                  - generic [ref=e488]:
+                    - generic [ref=e489]: "#风衣"
+                    - generic [ref=e490]: "#好物测评"
+                    - generic [ref=e491]: "#产品推荐"
+                    - generic [ref=e492]: "#专业种草"
+                    - generic [ref=e493]: "#短视频脚本"
+                    - generic [ref=e494]: "#强钩子"
+                    - generic [ref=e495]: "#转化"
+                  - text: 文本模型：本地模板；图片：素材库图文卡片
+                  - generic [ref=e496]:
+                    - button "编辑内容" [ref=e497]
+                    - button "执行发布" [ref=e498]
+              - article [ref=e499] [cursor=pointer]:
+                - generic [ref=e500]:
+                  - generic [ref=e501]:
+                    - generic [ref=e502]: 素材参考
+                    - img "素材参考" [ref=e503]
+                  - generic [ref=e504]:
+                    - generic [ref=e505]: 生成结果
+                    - img "封面" [ref=e506]
+                - generic [ref=e507]:
+                  - generic [ref=e508]: 小红书
+                  - generic [ref=e509]: 风险 低
+                  - generic [ref=e510]: 发布中心：等待登录
+                  - heading "换个场景看斯凯奇风衣，比硬推更容易种草" [level=3] [ref=e511]
+                  - paragraph [ref=e512]: 最近在整理风衣清单，这款斯凯奇风衣比较适合通勤族。 我会先看三个点：防风。目前参考价格 888，如果你也在找同类产品，可以先从使用场景和真实体验判断。 发布前提示：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；用户画像：女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。；内容风格：种草笔记、清单、测评、场景化标题。；标题规则：疑问句、强共鸣、生活场景，控制夸张词。；发布建议：保留真实试用感，图片要清爽，正文分段短。；客户提示：强调真实使用体验、图片质感和使用前后场景，不要像硬广。
+                  - generic [ref=e513]:
+                    - generic [ref=e514]: "#风衣"
+                    - generic [ref=e515]: "#真实测评"
+                    - generic [ref=e516]: "#种草笔记"
+                    - generic [ref=e517]: "#通勤好物"
+                  - text: 文本模型：本地模板；图片：素材库图文卡片
+                  - generic [ref=e518]:
+                    - button "编辑内容" [ref=e519]
+                    - button "执行发布" [ref=e520]
+              - article [ref=e521] [cursor=pointer]:
+                - generic [ref=e522]:
+                  - generic [ref=e523]:
+                    - generic [ref=e524]: 素材参考
+                    - img "素材参考" [ref=e525]
+                  - generic [ref=e526]:
+                    - generic [ref=e527]: 生成结果
+                    - img "封面" [ref=e528]
+                - generic [ref=e529]:
+                  - generic [ref=e530]: 抖音
+                  - generic [ref=e531]: 风险 低
+                  - generic [ref=e532]: 发布中心：待发布
+                  - heading "斯凯奇风衣适合谁？3 个场景说清楚" [level=3] [ref=e533]
+                  - paragraph [ref=e534]: 斯凯奇风衣：如果你正在找一款风衣，先看这 3 点：防风。适合通勤族，参考价格 888。发布时重点放在开头钩子、画面动作和真实演示，避免夸张承诺。
+                  - generic [ref=e535]:
+                    - generic [ref=e536]: "#风衣"
+                    - generic [ref=e537]: "#好物测评"
+                    - generic [ref=e538]: "#产品推荐"
+                    - generic [ref=e539]: "#促销转化"
+                    - generic [ref=e540]: "#短视频脚本"
+                    - generic [ref=e541]: "#强钩子"
+                    - generic [ref=e542]: "#转化"
+                  - text: 文本模型：本地模板；图片：素材库图文卡片
+                  - generic [ref=e543]:
+                    - button "编辑内容" [ref=e544]
+                    - button "执行发布" [ref=e545]
+              - article [ref=e546] [cursor=pointer]:
+                - generic [ref=e547]:
+                  - generic [ref=e548]:
+                    - generic [ref=e549]: 素材参考
+                    - img "素材参考" [ref=e550]
+                  - generic [ref=e551]:
+                    - generic [ref=e552]: 生成结果
+                    - img "封面" [ref=e553]
+                - generic [ref=e554]:
+                  - generic [ref=e555]: 快手
+                  - generic [ref=e556]: 风险 低
+                  - generic [ref=e557]: 发布中心：待发布
+                  - heading "斯凯奇风衣，日常用着顺手才是真的" [level=3] [ref=e558]
+                  - paragraph [ref=e559]: 这款斯凯奇风衣不是靠夸张包装，主要看中防风。日常用起来省心，适合通勤族。参考价格 888，发布前建议再核对库存和活动价。
+                  - generic [ref=e560]:
+                    - generic [ref=e561]: "#风衣"
+                    - generic [ref=e562]: "#实用好物"
+                    - generic [ref=e563]: "#真实分享"
+                  - text: 文本模型：本地模板；图片：素材库图文卡片
+                  - generic [ref=e564]:
+                    - button "编辑内容" [ref=e565]
+                    - button "执行发布" [ref=e566]
+              - article [ref=e567] [cursor=pointer]:
+                - generic [ref=e568]:
+                  - generic [ref=e569]:
+                    - generic [ref=e570]: 素材参考
+                    - img "素材参考" [ref=e571]
+                  - generic [ref=e572]:
+                    - generic [ref=e573]: 生成结果
+                    - img "封面" [ref=e574]
+                - generic [ref=e575]:
+                  - generic [ref=e576]: 视频号
+                  - generic [ref=e577]: 风险 低
+                  - generic [ref=e578]: 发布中心：待发布
+                  - heading "LumiCare 斯凯奇风衣产品介绍" [level=3] [ref=e579]
+                  - paragraph [ref=e580]: 斯凯奇风衣面向通勤族，核心特点是防风。我们建议结合真实使用场景了解产品，发布前可咨询客服确认规格、库存和活动信息。
+                  - generic [ref=e581]:
+                    - generic [ref=e582]: "#LumiCare"
+                    - generic [ref=e583]: "#风衣"
+                    - generic [ref=e584]: "#产品介绍"
+                  - text: 文本模型：本地模板；图片：素材库图文卡片
+                  - generic [ref=e585]:
+                    - button "编辑内容" [ref=e586]
+                    - button "执行发布" [ref=e587]
+  - status

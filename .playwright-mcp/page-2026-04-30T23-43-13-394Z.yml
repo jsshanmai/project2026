@@ -1,0 +1,243 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]: A
+        - generic [ref=e6]:
+          - strong [ref=e7]: Auto Social Studio
+          - text: 企业内容发布台
+      - navigation "主导航" [ref=e8]:
+        - button "⌂ 今日工作台" [ref=e9] [cursor=pointer]:
+          - generic [ref=e10]: ⌂
+          - generic [ref=e11]: 今日工作台
+        - button "▦ 产品素材库" [ref=e12] [cursor=pointer]:
+          - generic [ref=e13]: ▦
+          - generic [ref=e14]: 产品素材库
+        - button "▤ 内容库" [ref=e15] [cursor=pointer]:
+          - generic [ref=e16]: ▤
+          - generic [ref=e17]: 内容库
+        - button "✦ AI生成中心" [ref=e18] [cursor=pointer]:
+          - generic [ref=e19]: ✦
+          - generic [ref=e20]: AI生成中心
+        - button "✓ 审核队列 7" [ref=e21] [cursor=pointer]:
+          - generic [ref=e22]: ✓
+          - generic [ref=e23]: 审核队列
+          - emphasis [ref=e24]: "7"
+        - button "↗ 发布中心" [ref=e25] [cursor=pointer]:
+          - generic [ref=e26]: ↗
+          - generic [ref=e27]: 发布中心
+        - button "⌁ 数据看板" [ref=e28] [cursor=pointer]:
+          - generic [ref=e29]: ⌁
+          - generic [ref=e30]: 数据看板
+        - button "⚙ 系统设置" [active] [ref=e31] [cursor=pointer]:
+          - generic [ref=e32]: ⚙
+          - generic [ref=e33]: 系统设置
+      - generic [ref=e34]:
+        - heading "套餐与用量" [level=3] [ref=e35]
+        - generic [ref=e37]:
+          - generic [ref=e38]: AI生成点数
+          - generic [ref=e39]: 12,450 / 30,000
+        - generic [ref=e43]:
+          - generic [ref=e44]: 本月发布数
+          - generic [ref=e45]: 320 / 1,000
+        - generic [ref=e49]:
+          - generic [ref=e50]: 存储空间
+          - generic [ref=e51]: 238 / 1,024 GB
+        - button "查看详情" [ref=e54] [cursor=pointer]
+    - main [ref=e55]:
+      - generic [ref=e56]:
+        - combobox "选择团队" [ref=e59]:
+          - option "品牌运营部" [selected]
+        - generic [ref=e60]:
+          - button "🔔 12" [ref=e61] [cursor=pointer]:
+            - text: 🔔
+            - generic [ref=e62]: "12"
+          - button "?" [ref=e63] [cursor=pointer]
+          - button "⚙" [ref=e64] [cursor=pointer]
+          - generic [ref=e65]:
+            - generic [ref=e66]: 张
+            - generic [ref=e67]:
+              - strong [ref=e68]: 张晓宁
+              - generic [ref=e69]: 运营专员
+      - generic [ref=e412]:
+        - generic [ref=e414]:
+          - heading "系统设置" [level=1] [ref=e415]
+          - paragraph [ref=e416]: 配置 AI 模型、平台账号、品牌规范和团队权限
+        - generic [ref=e417]:
+          - generic [ref=e418]:
+            - heading "AI 模型设置" [level=2] [ref=e420]
+            - generic [ref=e421]:
+              - heading "DeepSeek · 文案模型 未配置" [level=3] [ref=e422]:
+                - text: DeepSeek · 文案模型
+                - generic [ref=e423]: 未配置
+              - generic [ref=e424]:
+                - text: API Base URL
+                - textbox "API Base URL" [ref=e425]: https://api.deepseek.com
+              - generic [ref=e426]:
+                - text: 模型名称
+                - textbox "模型名称" [ref=e427]: deepseek-chat
+              - generic [ref=e428]:
+                - text: 备用模型
+                - textbox "备用模型" [ref=e429]: deepseek-reasoner
+              - generic [ref=e430]:
+                - text: temperature
+                - spinbutton "temperature" [ref=e431]: "0.72"
+              - generic [ref=e432]:
+                - text: 最大 token
+                - spinbutton "最大 token" [ref=e433]: "1800"
+              - generic [ref=e434]:
+                - text: API Key
+                - textbox "API Key" [ref=e435]:
+                  - /placeholder: 留空则不修改本地密钥
+              - generic [ref=e436]:
+                - checkbox "启用" [checked] [ref=e437]
+                - text: 启用
+              - generic [ref=e438]:
+                - checkbox "启用思考模式" [ref=e439]
+                - text: 启用思考模式
+              - button "保存配置" [ref=e440] [cursor=pointer]
+            - generic [ref=e441]:
+              - heading "OpenAI · 图片模型 未配置" [level=3] [ref=e442]:
+                - text: OpenAI · 图片模型
+                - generic [ref=e443]: 未配置
+              - generic [ref=e444]:
+                - text: API Base URL
+                - textbox "API Base URL" [ref=e445]: https://api.openai.com/v1
+              - generic [ref=e446]:
+                - text: 模型名称
+                - textbox "模型名称" [ref=e447]: gpt-image-1.5
+              - generic [ref=e448]:
+                - text: 备用模型
+                - textbox "备用模型" [ref=e449]: gpt-image-1
+              - generic [ref=e450]:
+                - text: 图片质量
+                - textbox "图片质量" [ref=e451]: medium
+              - generic [ref=e452]:
+                - text: 图片尺寸
+                - textbox "图片尺寸" [ref=e453]: 1024x1536
+              - generic [ref=e454]:
+                - text: API Key
+                - textbox "API Key" [ref=e455]:
+                  - /placeholder: 留空则不修改本地密钥
+              - generic [ref=e456]:
+                - checkbox "启用" [checked] [ref=e457]
+                - text: 启用
+              - generic [ref=e458]:
+                - checkbox "透明背景" [ref=e459]
+                - text: 透明背景
+              - button "保存配置" [ref=e460] [cursor=pointer]
+          - generic [ref=e461]:
+            - generic [ref=e462]:
+              - heading "后台数据连接" [level=2] [ref=e463]
+              - generic [ref=e464]: 当前：本地 JSON 文件
+            - generic [ref=e465]:
+              - generic [ref=e466]:
+                - heading "本地 JSON 文件 当前使用 connected" [level=3] [ref=e467]:
+                  - text: 本地 JSON 文件
+                  - generic [ref=e468]: 当前使用
+                  - generic [ref=e469]: connected
+                - paragraph [ref=e470]: 默认开发模式，数据写入 data/store.json，密钥写入 data/secrets.local.json。
+                - generic [ref=e471]:
+                  - text: 数据文件路径
+                  - textbox "数据文件路径" [ref=e472]: data/store.json
+                - generic [ref=e473]:
+                  - text: 密钥文件路径
+                  - textbox "密钥文件路径" [ref=e474]: data/secrets.local.json
+                - generic [ref=e475]:
+                  - text: 生成素材目录
+                  - textbox "生成素材目录" [ref=e476]: data/generated-assets
+                - generic [ref=e477]:
+                  - checkbox "启用连接" [checked] [ref=e478]
+                  - text: 启用连接
+                - generic [ref=e479]:
+                  - checkbox "设为当前数据源" [checked] [ref=e480]
+                  - text: 设为当前数据源
+                - generic [ref=e481]: 本地 JSON 可读写：data\store.json
+                - generic [ref=e482]:
+                  - button "测试连接" [ref=e483] [cursor=pointer]
+                  - button "保存连接" [ref=e484] [cursor=pointer]
+              - generic [ref=e485]:
+                - heading "PostgreSQL 主库 not_configured" [level=3] [ref=e486]:
+                  - text: PostgreSQL 主库
+                  - generic [ref=e487]: not_configured
+                - paragraph [ref=e488]: 企业部署模式，保存产品、内容、审核、任务和日志。
+                - generic [ref=e489]:
+                  - text: 连接字符串
+                  - textbox "连接字符串" [ref=e490]:
+                    - /placeholder: postgres://user:password@host:5432/db
+                - generic [ref=e491]:
+                  - text: 连接池最小值
+                  - spinbutton "连接池最小值" [ref=e492]: "1"
+                - generic [ref=e493]:
+                  - text: 连接池最大值
+                  - spinbutton "连接池最大值" [ref=e494]: "8"
+                - generic [ref=e495]:
+                  - checkbox "启用连接" [ref=e496]
+                  - text: 启用连接
+                - generic [ref=e497]:
+                  - checkbox "设为当前数据源" [ref=e498]
+                  - text: 设为当前数据源
+                - generic [ref=e499]:
+                  - button "测试连接" [ref=e500] [cursor=pointer]
+                  - button "保存连接" [ref=e501] [cursor=pointer]
+              - generic [ref=e502]:
+                - heading "S3 / MinIO 素材存储 not_configured" [level=3] [ref=e503]:
+                  - text: S3 / MinIO 素材存储
+                  - generic [ref=e504]: not_configured
+                - paragraph [ref=e505]: 企业素材、生成封面、失败截图和发布凭证的对象存储。
+                - generic [ref=e506]:
+                  - text: Endpoint
+                  - textbox "Endpoint" [ref=e507]:
+                    - /placeholder: https://s3.example.com
+                - generic [ref=e508]:
+                  - text: Bucket
+                  - textbox "Bucket" [ref=e509]
+                - generic [ref=e510]:
+                  - text: Region
+                  - textbox "Region" [ref=e511]: auto
+                - generic [ref=e512]:
+                  - checkbox "启用连接" [ref=e513]
+                  - text: 启用连接
+                - generic [ref=e514]:
+                  - checkbox "设为当前数据源" [ref=e515]
+                  - text: 设为当前数据源
+                - generic [ref=e516]:
+                  - button "测试连接" [ref=e517] [cursor=pointer]
+                  - button "保存连接" [ref=e518] [cursor=pointer]
+          - generic [ref=e519]:
+            - heading "平台账号" [level=2] [ref=e521]
+            - paragraph [ref=e522]:
+              - strong [ref=e523]: 小红书：
+              - text: LumiCare 官方号
+              - generic [ref=e524]: 需要登录
+              - text: 半自动发布 · 人工审核 开启 · 重试 2 次
+            - paragraph [ref=e525]:
+              - strong [ref=e526]: 抖音：
+              - text: LumiCare 护肤研究所
+              - generic [ref=e527]: 已登录
+              - text: 自动发布 · 人工审核 开启 · 重试 2 次
+            - paragraph [ref=e528]:
+              - strong [ref=e529]: 快手：
+              - text: DailyMate 实用好物
+              - generic [ref=e530]: 已登录
+              - text: 自动发布 · 人工审核 开启 · 重试 2 次
+            - paragraph [ref=e531]:
+              - strong [ref=e532]: 视频号：
+              - text: 品牌运营助手
+              - generic [ref=e533]: 已登录
+              - text: 自动发布 · 人工审核 开启 · 重试 1 次
+          - generic [ref=e534]:
+            - heading "团队权限" [level=2] [ref=e536]
+            - paragraph [ref=e537]:
+              - strong [ref=e538]: 张晓宁
+              - text: · 运营专员
+              - text: create_content / submit_review / create_publish_task
+            - paragraph [ref=e539]:
+              - strong [ref=e540]: 李思雨
+              - text: · 审核主管
+              - text: review_content / approve_publish
+            - paragraph [ref=e541]:
+              - strong [ref=e542]: 王子墨
+              - text: · 管理员
+              - text: manage_settings / manage_team / view_dashboard
+  - status

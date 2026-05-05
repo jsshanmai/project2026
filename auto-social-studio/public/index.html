@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Auto Social Studio</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">A</div>
+          <div>
+            <strong>Auto Social Studio</strong>
+            <span>企业内容发布台</span>
+          </div>
+        </div>
+        <nav class="nav-list" aria-label="主导航">
+          <button class="nav-item is-active" data-view="dashboard"><span class="nav-icon">⌁</span><span>今日工作台</span></button>
+          <button class="nav-item" data-view="assets"><span class="nav-icon">▣</span><span>产品素材库</span></button>
+          <button class="nav-item" data-view="content"><span class="nav-icon">✎</span><span>内容提示词库</span></button>
+          <button class="nav-item" data-view="generate"><span class="nav-icon">✦</span><span>AI 生成中心</span></button>
+          <button class="nav-item" data-view="review"><span class="nav-icon">✓</span><span>审核队列</span><em id="reviewBadge">0</em></button>
+          <button class="nav-item" data-view="publish"><span class="nav-icon">↗</span><span>发布中心</span></button>
+          <button class="nav-item" data-view="analytics"><span class="nav-icon">∿</span><span>数据看板</span></button>
+          <button class="nav-item" data-view="settings"><span class="nav-icon">⚙</span><span>系统设置</span></button>
+        </nav>
+        <div class="usage-card" id="usageCard"></div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="team-switch">
+            <span class="team-dot"></span>
+            <select id="teamSelect" aria-label="选择团队"></select>
+          </div>
+          <div class="top-actions">
+            <button class="icon-btn" type="button" title="通知">铃<b>12</b></button>
+            <button class="icon-btn" type="button" title="帮助">?</button>
+            <button class="icon-btn" type="button" title="系统设置" data-jump="settings">⚙</button>
+            <div class="user-chip" id="userChip"></div>
+          </div>
+        </header>
+
+        <section class="view is-active" id="view-dashboard">
+          <div class="page-heading">
+            <div>
+              <h1>今日工作台</h1>
+              <p>从产品素材、发布前提示词、AI 生成、审核到发布任务的全流程工作台。</p>
+            </div>
+            <div class="heading-actions">
+              <input type="date" id="workDate" />
+              <button class="secondary-btn" data-jump="generate">进入生成中心</button>
+            </div>
+          </div>
+
+          <div class="workflow-band">
+            <div class="workflow-title">内容生产流程</div>
+            <div class="workflow-step is-done"><b>1</b><strong>素材入库</strong><span>产品图保存在本地文件夹</span></div>
+            <div class="workflow-line"></div>
+            <div class="workflow-step is-active"><b>2</b><strong>提示词生成</strong><span>平台画像参与生成</span></div>
+            <div class="workflow-line"></div>
+            <div class="workflow-step"><b>3</b><strong>审核确认</strong><span>通过后可发布</span></div>
+            <div class="workflow-line"></div>
+            <div class="workflow-step"><b>4</b><strong>发布任务</strong><span>生成后自动进入发布中心</span></div>
+          </div>
+
+          <div class="overview-grid">
+            <section class="panel product-panel">
+              <div class="panel-title">
+                <h2>产品素材库</h2>
+                <button class="link-btn" data-jump="assets">全部产品</button>
+              </div>
+              <div class="toolbar">
+                <select id="productFilter"><option value="">全部分类</option></select>
+                <input id="productSearch" type="search" placeholder="搜索产品名称" />
+              </div>
+              <div class="product-list" id="dashboardProducts"></div>
+              <button class="wide-link" data-jump="assets">新增产品和上传图片</button>
+            </section>
+
+            <section class="panel generate-panel">
+              <div class="panel-title">
+                <h2>AI 生成中心</h2>
+                <button class="link-btn" data-jump="generate">生成记录</button>
+              </div>
+              <div id="quickGenerate"></div>
+            </section>
+
+            <section class="panel preview-panel">
+              <div class="panel-title">
+                <h2>多平台预览</h2>
+                <div class="compact-control">
+                  <span>版本</span>
+                  <select id="previewVersion"><option>最新</option></select>
+                </div>
+              </div>
+              <div class="platform-tabs" id="previewTabs"></div>
+              <div class="preview-wrap" id="previewWrap"></div>
+            </section>
+          </div>
+
+          <div class="bottom-grid">
+            <section class="panel">
+              <div class="panel-title"><h2>审核队列</h2><button class="link-btn" data-jump="review">查看全部</button></div>
+              <div class="table-wrap" id="reviewMiniTable"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-title"><h2>发布任务状态</h2><button class="link-btn" data-jump="publish">查看全部</button></div>
+              <div class="table-wrap" id="taskMiniTable"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-title"><h2>数据看板</h2><button class="link-btn" data-jump="analytics">进入数据看板</button></div>
+              <div id="miniAnalytics"></div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="view-assets">
+          <div class="page-heading">
+            <div>
+              <h1>产品素材库</h1>
+              <p>上传图片后会在本地创建独立素材文件夹，方便后续生成、整理和调用。</p>
+            </div>
+          </div>
+          <div class="split-layout">
+            <section class="panel">
+              <div class="panel-title"><h2>产品信息与照片入库</h2><span id="activeAssetProduct"></span></div>
+              <form class="form-grid" id="productForm">
+                <input type="hidden" name="productId" id="materialProductId" />
+                <label>产品名称<input name="name" required placeholder="如：舒缓修护精华液" /></label>
+                <label>品类<input name="category" placeholder="如：护肤品" /></label>
+                <label>活动价格<input name="price" placeholder="如：129 元 / 30ml" /></label>
+                <label>目标人群<input name="targetAudience" placeholder="如：敏感肌、通勤族" /></label>
+                <label class="span-2">产品描述<textarea name="description" rows="3"></textarea></label>
+                <label class="span-2">卖点（逗号分隔）<textarea name="sellingPoints" rows="3" placeholder="轻便、防水、耐用"></textarea></label>
+                <label>素材标签<input name="tags" placeholder="白底图，场景图，封面候选" /></label>
+                <label>素材备注<input name="note" placeholder="例如：主图、模特图、客户指定图" /></label>
+                <label class="span-2 file-drop">
+                  <span>选择图片</span>
+                  <input name="assetFile" type="file" accept="image/*" required />
+                  <strong>点击选择本地图片</strong>
+                  <small id="assetFileName">未选择文件</small>
+                </label>
+                <button class="primary-btn span-2" type="submit">上传产品信息和照片并保存到本地文件夹</button>
+              </form>
+            </section>
+            <section class="panel">
+              <div class="panel-title"><h2>侧边素材库</h2><span id="assetCount"></span></div>
+              <div class="asset-library">
+                <div class="asset-products" id="assetProductList"></div>
+                <div class="asset-grid" id="assetGrid"></div>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="view-content">
+          <div class="page-heading">
+            <div>
+              <h1>内容提示词库</h1>
+              <p>这里是发布前的提示词环节，品牌语气、平台画像和客户补充提示词都会进入生成上下文。</p>
+            </div>
+          </div>
+          <div class="content-grid" id="contentLibrary"></div>
+        </section>
+
+        <section class="view" id="view-generate">
+          <div class="page-heading">
+            <div>
+              <h1>AI 生成中心</h1>
+              <p>选择产品和平台后生成内容；结果会自动出现在发布中心的“待审核”任务区域。</p>
+            </div>
+          </div>
+          <div class="generator-layout">
+            <section class="panel">
+              <div class="panel-title"><h2>生成设置</h2><span id="generateProductAssets"></span></div>
+              <form id="generateForm" class="stack-form">
+                <label>选择产品<select name="productId" id="generateProduct"></select></label>
+                <label>文本模型<select name="textModelId" id="textModelSelect"></select></label>
+                <label>图片模型<select name="imageModelId" id="imageModelSelect"></select></label>
+                <label>视频模型<select name="videoModelId" id="videoModelSelect"></select></label>
+                <div>
+                  <div class="field-title">选择平台（可多选）</div>
+                  <div class="check-grid" id="generatePlatforms"></div>
+                </div>
+                <label>内容风格<select name="style"><option>专业种草</option><option>真实测评</option><option>促销转化</option><option>品牌介绍</option></select></label>
+                <div>
+                  <div class="field-title">内容类型</div>
+                  <div class="check-grid">
+                    <label><input type="checkbox" name="contentTypes" value="图文笔记" checked />图文笔记</label>
+                    <label><input type="checkbox" name="contentTypes" value="短视频脚本" checked />短视频脚本</label>
+                    <label><input type="checkbox" name="contentTypes" value="图文卡片" checked />图文卡片</label>
+                    <label><input type="checkbox" name="contentTypes" value="直播脚本" />直播脚本</label>
+                  </div>
+                </div>
+                <label>活动说明<textarea name="campaign" rows="3" placeholder="可填写活动价、促销节点、库存限制等"></textarea></label>
+                <label>额外要求<textarea name="extraRequirement" rows="3" placeholder="比如语气更克制、避开某些词、强调某个卖点"></textarea></label>
+                <label class="switch-row"><input type="checkbox" name="generateImage" checked /> 调用图片模型生成封面/图文卡片</label>
+                <label class="switch-row"><input type="checkbox" name="generateVideo" /> 提交视频模型任务（Veo 3.1）</label>
+                <details>
+                  <summary>生成链路说明</summary>
+                  <p>文案优先使用 DeepSeek；内容提示词库中的平台画像、客户提示词和合规提示会一起传入。图片默认使用系统设置中的 ChatGPT Image 2 / GPT Image 模型。</p>
+                </details>
+                <button class="primary-btn" type="submit">生成内容并创建发布任务</button>
+              </form>
+            </section>
+            <section class="panel result-panel">
+              <div class="panel-title"><h2>生成结果</h2><span id="generateStatus"></span></div>
+              <div id="generatedResults"></div>
+              <div id="generateEditPanel"></div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="view-review">
+          <div class="page-heading">
+            <div>
+              <h1>审核队列</h1>
+              <p>人工确认内容合规性、品牌语气和发布风险。</p>
+            </div>
+          </div>
+          <section class="panel"><div id="reviewTable"></div></section>
+        </section>
+
+        <section class="view" id="view-publish">
+          <div class="page-heading">
+            <div>
+              <h1>发布中心</h1>
+              <p>AI 生成后自动出现待审核任务；删除后不再显示在该区域。</p>
+            </div>
+            <div class="heading-actions">
+              <button class="secondary-btn" id="approveReadyTasks">通过待审核内容</button>
+              <button class="secondary-btn" data-run-task="all">执行可发布任务</button>
+              <button class="primary-btn" id="createPublishTask">从已通过内容创建任务</button>
+            </div>
+          </div>
+          <section class="panel"><div id="publishTable"></div></section>
+          <section class="panel">
+            <div class="panel-title"><h2>发布日志</h2></div>
+            <div id="logList" class="log-list"></div>
+          </section>
+        </section>
+
+        <section class="view" id="view-analytics">
+          <div class="page-heading">
+            <div>
+              <h1>数据看板</h1>
+              <p>支持系统数据和客户手动录入的平台数据，字段可选填。</p>
+            </div>
+          </div>
+          <div class="analytics-layout" id="analyticsPage"></div>
+        </section>
+
+        <section class="view" id="view-settings">
+          <div class="page-heading">
+            <div>
+              <h1>系统设置</h1>
+              <p>二级菜单管理 AI 设置、数据连接、平台账号和团队权限。</p>
+            </div>
+          </div>
+          <div id="settingsPage"></div>
+        </section>
+      </main>
+    </div>
+
+    <div id="toast" class="toast" role="status"></div>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

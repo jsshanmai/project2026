@@ -1,0 +1,153 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]: A
+        - generic [ref=e6]:
+          - strong [ref=e7]: Auto Social Studio
+          - text: 企业内容发布台
+      - navigation "主导航" [ref=e8]:
+        - button "⌂ 今日工作台" [ref=e9] [cursor=pointer]:
+          - generic [ref=e10]: ⌂
+          - generic [ref=e11]: 今日工作台
+        - button "▦ 产品素材库" [ref=e12] [cursor=pointer]:
+          - generic [ref=e13]: ▦
+          - generic [ref=e14]: 产品素材库
+        - button "▤ 内容库" [ref=e15] [cursor=pointer]:
+          - generic [ref=e16]: ▤
+          - generic [ref=e17]: 内容库
+        - button "✦ AI生成中心" [ref=e18] [cursor=pointer]:
+          - generic [ref=e19]: ✦
+          - generic [ref=e20]: AI生成中心
+        - button "✓ 审核队列 7" [ref=e21] [cursor=pointer]:
+          - generic [ref=e22]: ✓
+          - generic [ref=e23]: 审核队列
+          - emphasis [ref=e24]: "7"
+        - button "↗ 发布中心" [active] [ref=e25] [cursor=pointer]:
+          - generic [ref=e26]: ↗
+          - generic [ref=e27]: 发布中心
+        - button "⌁ 数据看板" [ref=e28] [cursor=pointer]:
+          - generic [ref=e29]: ⌁
+          - generic [ref=e30]: 数据看板
+        - button "⚙ 系统设置" [ref=e31] [cursor=pointer]:
+          - generic [ref=e32]: ⚙
+          - generic [ref=e33]: 系统设置
+      - generic [ref=e34]:
+        - heading "套餐与用量" [level=3] [ref=e35]
+        - generic [ref=e37]:
+          - generic [ref=e38]: AI生成点数
+          - generic [ref=e39]: 12,450 / 30,000
+        - generic [ref=e43]:
+          - generic [ref=e44]: 本月发布数
+          - generic [ref=e45]: 320 / 1,000
+        - generic [ref=e49]:
+          - generic [ref=e50]: 存储空间
+          - generic [ref=e51]: 238 / 1,024 GB
+        - button "查看详情" [ref=e54] [cursor=pointer]
+    - main [ref=e55]:
+      - generic [ref=e56]:
+        - combobox "选择团队" [ref=e59]:
+          - option "品牌运营部" [selected]
+        - generic [ref=e60]:
+          - button "🔔 12" [ref=e61] [cursor=pointer]:
+            - text: 🔔
+            - generic [ref=e62]: "12"
+          - button "?" [ref=e63] [cursor=pointer]
+          - button "⚙" [ref=e64] [cursor=pointer]
+          - generic [ref=e65]:
+            - generic [ref=e66]: 张
+            - generic [ref=e67]:
+              - strong [ref=e68]: 张晓宁
+              - generic [ref=e69]: 运营专员
+      - generic [ref=e313]:
+        - generic [ref=e314]:
+          - generic [ref=e315]:
+            - heading "发布中心" [level=1] [ref=e316]
+            - paragraph [ref=e317]: 多平台任务队列、失败重试、小红书半自动发布
+          - button "从已通过内容创建任务" [ref=e318] [cursor=pointer]
+        - table [ref=e321]:
+          - rowgroup [ref=e322]:
+            - row "平台 内容标题 发布时间 状态 进度 挂起说明 操作" [ref=e323]:
+              - columnheader "平台" [ref=e324]
+              - columnheader "内容标题" [ref=e325]
+              - columnheader "发布时间" [ref=e326]
+              - columnheader "状态" [ref=e327]
+              - columnheader "进度" [ref=e328]
+              - columnheader "挂起说明" [ref=e329]
+              - columnheader "操作" [ref=e330]
+          - rowgroup [ref=e331]:
+            - row "小红书 换个场景看舒缓修护精华液，比硬推更容易种草 2026/5/1 08:41:57 等待登录 任务创建时账号未登录 请在打开的网页登录页完成登录，然后回到发布中心点击“我已登录并继续”。 打开登录页 我已登录并继续" [ref=e332]:
+              - cell "小红书" [ref=e333]:
+                - generic [ref=e334]: 小红书
+              - cell "换个场景看舒缓修护精华液，比硬推更容易种草" [ref=e335]
+              - cell "2026/5/1 08:41:57" [ref=e336]
+              - cell "等待登录" [ref=e337]:
+                - generic [ref=e338]: 等待登录
+              - cell [ref=e339]
+              - cell "任务创建时账号未登录 请在打开的网页登录页完成登录，然后回到发布中心点击“我已登录并继续”。" [ref=e342]:
+                - generic [ref=e343]:
+                  - strong [ref=e344]: 任务创建时账号未登录
+                  - generic [ref=e345]: 请在打开的网页登录页完成登录，然后回到发布中心点击“我已登录并继续”。
+              - cell "打开登录页 我已登录并继续" [ref=e346]:
+                - link "打开登录页" [ref=e347] [cursor=pointer]:
+                  - /url: https://creator.xiaohongshu.com/
+                - button "我已登录并继续" [ref=e348] [cursor=pointer]
+            - row "小红书 换个场景看舒缓修护精华液，比硬推更容易种草 2026/5/1 08:41:03 需要登录 无 打开登录页 我已登录并继续" [ref=e349]:
+              - cell "小红书" [ref=e350]:
+                - generic [ref=e351]: 小红书
+              - cell "换个场景看舒缓修护精华液，比硬推更容易种草" [ref=e352]
+              - cell "2026/5/1 08:41:03" [ref=e353]
+              - cell "需要登录" [ref=e354]:
+                - generic [ref=e355]: 需要登录
+              - cell [ref=e356]
+              - cell "无" [ref=e359]
+              - cell "打开登录页 我已登录并继续" [ref=e360]:
+                - link "打开登录页" [ref=e361] [cursor=pointer]:
+                  - /url: https://creator.xiaohongshu.com/
+                - button "我已登录并继续" [ref=e362] [cursor=pointer]
+            - row "小红书 舒缓修护精华液推广 2026/5/23 20:00:00 需要登录 无 打开登录页 我已登录并继续" [ref=e363]:
+              - cell "小红书" [ref=e364]:
+                - generic [ref=e365]: 小红书
+              - cell "舒缓修护精华液推广" [ref=e366]
+              - cell "2026/5/23 20:00:00" [ref=e367]
+              - cell "需要登录" [ref=e368]:
+                - generic [ref=e369]: 需要登录
+              - cell [ref=e370]
+              - cell "无" [ref=e373]
+              - cell "打开登录页 我已登录并继续" [ref=e374]:
+                - link "打开登录页" [ref=e375] [cursor=pointer]:
+                  - /url: https://creator.xiaohongshu.com/
+                - button "我已登录并继续" [ref=e376] [cursor=pointer]
+            - row "抖音 舒缓修护精华液种草 2026/5/23 22:30:00 已发布 无 执行" [ref=e377]:
+              - cell "抖音" [ref=e378]:
+                - generic [ref=e379]: 抖音
+              - cell "舒缓修护精华液种草" [ref=e380]
+              - cell "2026/5/23 22:30:00" [ref=e381]
+              - cell "已发布" [ref=e382]:
+                - generic [ref=e383]: 已发布
+              - cell [ref=e384]
+              - cell "无" [ref=e387]
+              - cell "执行" [ref=e388]:
+                - button "执行" [ref=e389] [cursor=pointer]
+        - generic [ref=e390]:
+          - heading "发布日志" [level=2] [ref=e392]
+          - generic [ref=e393]:
+            - generic [ref=e394]:
+              - strong [ref=e395]: 小红书任务已创建并挂起，等待人工登录后继续自动发布。
+              - generic [ref=e396]: 2026/5/1 07:41:57
+            - generic [ref=e397]:
+              - strong [ref=e398]: 小红书内容已通过：换个场景看舒缓修护精华液，比硬推更容易种草
+              - generic [ref=e399]: 2026/5/1 07:41:57
+            - generic [ref=e400]:
+              - strong [ref=e401]: 小红书任务已创建，等待人工登录。
+              - generic [ref=e402]: 2026/5/1 07:41:03
+            - generic [ref=e403]:
+              - strong [ref=e404]: 小红书内容已通过：换个场景看舒缓修护精华液，比硬推更容易种草
+              - generic [ref=e405]: 2026/5/1 07:41:03
+            - generic [ref=e406]:
+              - strong [ref=e407]: 小红书任务已创建，等待人工登录。
+              - generic [ref=e408]: 2026/5/1 09:00:00
+            - generic [ref=e409]:
+              - strong [ref=e410]: 抖音任务已发布。
+              - generic [ref=e411]: 2026/5/1 09:00:00
+  - status

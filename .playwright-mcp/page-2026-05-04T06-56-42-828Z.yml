@@ -1,0 +1,130 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]: A
+        - generic [ref=e6]:
+          - strong [ref=e7]: Auto Social Studio
+          - text: 企业内容发布台
+      - navigation "主导航" [ref=e8]:
+        - button "⌁ 今日工作台" [ref=e9] [cursor=pointer]:
+          - generic [ref=e10]: ⌁
+          - generic [ref=e11]: 今日工作台
+        - button "▣ 产品素材库" [active] [ref=e12] [cursor=pointer]:
+          - generic [ref=e13]: ▣
+          - generic [ref=e14]: 产品素材库
+        - button "✎ 内容提示词库" [ref=e15] [cursor=pointer]:
+          - generic [ref=e16]: ✎
+          - generic [ref=e17]: 内容提示词库
+        - button "✦ AI 生成中心" [ref=e18] [cursor=pointer]:
+          - generic [ref=e19]: ✦
+          - generic [ref=e20]: AI 生成中心
+        - button "✓ 审核队列 2" [ref=e21] [cursor=pointer]:
+          - generic [ref=e22]: ✓
+          - generic [ref=e23]: 审核队列
+          - emphasis [ref=e24]: "2"
+        - button "↗ 发布中心" [ref=e25] [cursor=pointer]:
+          - generic [ref=e26]: ↗
+          - generic [ref=e27]: 发布中心
+        - button "∿ 数据看板" [ref=e28] [cursor=pointer]:
+          - generic [ref=e29]: ∿
+          - generic [ref=e30]: 数据看板
+        - button "⚙ 系统设置" [ref=e31] [cursor=pointer]:
+          - generic [ref=e32]: ⚙
+          - generic [ref=e33]: 系统设置
+      - generic [ref=e34]:
+        - heading "套餐与用量" [level=3] [ref=e35]
+        - generic [ref=e37]:
+          - generic [ref=e38]: AI 生成点数
+          - generic [ref=e39]: 12,450 / 30,000
+        - generic [ref=e43]:
+          - generic [ref=e44]: 本月发布数
+          - generic [ref=e45]: 320 / 1,000
+        - generic [ref=e49]:
+          - generic [ref=e50]: 存储空间
+          - generic [ref=e51]: 238 / 1,024 GB
+        - button "查看详情" [ref=e54] [cursor=pointer]
+    - main [ref=e55]:
+      - generic [ref=e56]:
+        - combobox "选择团队" [ref=e59]:
+          - option "品牌运营部" [selected]
+        - generic [ref=e60]:
+          - button "铃 12" [ref=e61] [cursor=pointer]:
+            - text: 铃
+            - generic [ref=e62]: "12"
+          - button "?" [ref=e63] [cursor=pointer]
+          - button "⚙" [ref=e64] [cursor=pointer]
+          - generic [ref=e65]:
+            - generic [ref=e66]: 张
+            - generic [ref=e67]:
+              - strong [ref=e68]: 张晓安
+              - generic [ref=e69]: 运营专员
+      - generic [ref=e282]:
+        - generic [ref=e284]:
+          - heading "产品素材库" [level=1] [ref=e285]
+          - paragraph [ref=e286]: 上传图片后会在本地创建独立素材文件夹，方便后续生成、整理和调用。
+        - generic [ref=e287]:
+          - generic [ref=e288]:
+            - generic [ref=e289]:
+              - heading "新增产品" [level=2] [ref=e290]
+              - generic [ref=e291]: 当前：斯凯奇风衣
+            - generic [ref=e292]:
+              - generic [ref=e293]:
+                - text: 产品名称
+                - textbox "产品名称" [ref=e294]:
+                  - /placeholder: 如：舒缓修护精华液
+              - generic [ref=e295]:
+                - text: 品类
+                - textbox "品类" [ref=e296]:
+                  - /placeholder: 如：护肤品
+              - generic [ref=e297]:
+                - text: 活动价格
+                - textbox "活动价格" [ref=e298]:
+                  - /placeholder: 如：129 元 / 30ml
+              - generic [ref=e299]:
+                - text: 目标人群
+                - textbox "目标人群" [ref=e300]:
+                  - /placeholder: 如：敏感肌、通勤族
+              - generic [ref=e301]:
+                - text: 产品描述
+                - textbox "产品描述" [ref=e302]
+              - generic [ref=e303]:
+                - text: 卖点（逗号分隔）
+                - textbox "卖点（逗号分隔）" [ref=e304]:
+                  - /placeholder: 轻便、防水、耐用
+              - button "保存产品并用于上传" [ref=e305] [cursor=pointer]
+            - heading "上传图片素材" [level=2] [ref=e308]
+            - generic [ref=e309]:
+              - generic [ref=e310]:
+                - text: 关联产品
+                - combobox "关联产品" [ref=e311]:
+                  - option "斯凯奇风衣" [selected]
+              - generic [ref=e312]:
+                - text: 素材标签
+                - textbox "素材标签" [ref=e313]:
+                  - /placeholder: 白底图，场景图，封面候选
+              - generic [ref=e314] [cursor=pointer]:
+                - generic [ref=e315]: 选择图片
+                - button "选择图片 点击选择本地图片 未选择文件" [ref=e316]
+                - strong: 点击选择本地图片
+                - generic: 未选择文件
+              - button "上传并保存到本地文件夹" [ref=e317] [cursor=pointer]
+          - generic [ref=e318]:
+            - generic [ref=e319]:
+              - heading "侧边素材库" [level=2] [ref=e320]
+              - generic [ref=e321]: 1 个素材
+            - generic [ref=e322]:
+              - button "斯凯奇风衣 斯凯奇风衣 风衣 · 1 个素材" [ref=e324] [cursor=pointer]:
+                - img "斯凯奇风衣" [ref=e325]
+                - generic [ref=e326]:
+                  - strong [ref=e327]: 斯凯奇风衣
+                  - generic [ref=e328]: 风衣 · 1 个素材
+              - article [ref=e330]:
+                - img "斯凯奇风衣" [ref=e331]
+                - strong [ref=e332]: 斯凯奇风衣
+                - generic [ref=e333]: 本地素材
+                - generic [ref=e334]:
+                  - generic [ref=e335]: 本地上传
+                  - generic [ref=e336]: 风衣
+                - text: 文件夹：data\assets\prod_moqmmajk_78n53w\asset_moqmmaju_46a7yp 文件：a7a2b57079a3228aa78425e7801a2e92.jpg
+  - status

@@ -1,0 +1,203 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]: A
+        - generic [ref=e6]:
+          - strong [ref=e7]: Auto Social Studio
+          - text: 企业内容发布台
+      - navigation "主导航" [ref=e8]:
+        - button "⌂ 今日工作台" [ref=e9] [cursor=pointer]:
+          - generic [ref=e10]: ⌂
+          - generic [ref=e11]: 今日工作台
+        - button "▦ 产品素材库" [ref=e12] [cursor=pointer]:
+          - generic [ref=e13]: ▦
+          - generic [ref=e14]: 产品素材库
+        - button "▤ 内容库" [ref=e15] [cursor=pointer]:
+          - generic [ref=e16]: ▤
+          - generic [ref=e17]: 内容库
+        - button "✦ AI生成中心" [ref=e18] [cursor=pointer]:
+          - generic [ref=e19]: ✦
+          - generic [ref=e20]: AI生成中心
+        - button "✓ 审核队列 5" [ref=e411] [cursor=pointer]:
+          - generic [ref=e22]: ✓
+          - generic [ref=e23]: 审核队列
+          - emphasis [ref=e24]: "5"
+        - button "↗ 发布中心" [ref=e25] [cursor=pointer]:
+          - generic [ref=e26]: ↗
+          - generic [ref=e27]: 发布中心
+        - button "⌁ 数据看板" [ref=e28] [cursor=pointer]:
+          - generic [ref=e29]: ⌁
+          - generic [ref=e30]: 数据看板
+        - button "⚙ 系统设置" [ref=e31] [cursor=pointer]:
+          - generic [ref=e32]: ⚙
+          - generic [ref=e33]: 系统设置
+      - generic [ref=e34]:
+        - heading "套餐与用量" [level=3] [ref=e412]
+        - generic [ref=e414]:
+          - generic [ref=e415]: AI生成点数
+          - generic [ref=e416]: 12,450 / 30,000
+        - generic [ref=e420]:
+          - generic [ref=e421]: 本月发布数
+          - generic [ref=e422]: 320 / 1,000
+        - generic [ref=e426]:
+          - generic [ref=e427]: 存储空间
+          - generic [ref=e428]: 238 / 1,024 GB
+        - button "查看详情" [ref=e431] [cursor=pointer]
+    - main [ref=e55]:
+      - generic [ref=e56]:
+        - combobox "选择团队" [ref=e59]:
+          - option "品牌运营部" [selected]
+        - generic [ref=e60]:
+          - button "🔔 12" [ref=e61] [cursor=pointer]:
+            - text: 🔔
+            - generic [ref=e62]: "12"
+          - button "?" [ref=e63] [cursor=pointer]
+          - button "⚙" [ref=e64] [cursor=pointer]
+          - generic [ref=e65]:
+            - generic [ref=e432]: 张
+            - generic [ref=e433]:
+              - strong [ref=e434]: 张晓宁
+              - generic [ref=e435]: 运营专员
+      - generic [ref=e304]:
+        - generic [ref=e306]:
+          - heading "AI生成中心" [level=1] [ref=e307]
+          - paragraph [ref=e308]: 选择产品和平台，一次生成多平台内容包
+        - generic [ref=e309]:
+          - generic [ref=e310]:
+            - heading "生成设置" [level=2] [ref=e312]
+            - generic [ref=e313]:
+              - generic [ref=e314]:
+                - text: 选择产品
+                - combobox "选择产品" [ref=e315]:
+                  - option "舒缓修护精华液" [selected]
+                  - option "清透防晒霜 SPF50+"
+                  - option "智能电动牙刷 Pro"
+                  - option "轻奢通勤托特包"
+              - generic [ref=e316]:
+                - generic [ref=e317]: 选择平台（可多选）
+                - generic [ref=e318]:
+                  - generic [ref=e436]:
+                    - checkbox "小红书" [checked] [ref=e437]
+                    - text: 小红书
+                  - generic [ref=e438]:
+                    - checkbox "抖音" [ref=e439]
+                    - text: 抖音
+                  - generic [ref=e440]:
+                    - checkbox "快手" [ref=e441]
+                    - text: 快手
+                  - generic [ref=e442]:
+                    - checkbox "视频号" [ref=e443]
+                    - text: 视频号
+              - generic [ref=e327]:
+                - text: 内容风格
+                - combobox "内容风格" [ref=e328]:
+                  - option "专业种草" [selected]
+                  - option "真实测评"
+                  - option "促销转化"
+                  - option "品牌介绍"
+              - generic [ref=e329]:
+                - generic [ref=e330]: 内容类型
+                - generic [ref=e331]:
+                  - generic [ref=e332]:
+                    - checkbox "图文笔记" [checked] [ref=e333]
+                    - text: 图文笔记
+                  - generic [ref=e334]:
+                    - checkbox "短视频脚本" [checked] [ref=e335]
+                    - text: 短视频脚本
+                  - generic [ref=e336]:
+                    - checkbox "图文卡片" [checked] [ref=e337]
+                    - text: 图文卡片
+                  - generic [ref=e338]:
+                    - checkbox "直播脚本" [ref=e339]
+                    - text: 直播脚本
+              - generic [ref=e340]:
+                - text: 活动说明
+                - textbox "活动说明" [ref=e341]:
+                  - /placeholder: 可填写活动价、促销节点、库存限制等
+              - generic [ref=e342]:
+                - text: 额外要求
+                - textbox "额外要求" [ref=e343]:
+                  - /placeholder: 比如语气更克制、避开某些词
+              - generic [ref=e344]:
+                - checkbox "调用图片模型生成封面/图文卡片" [checked] [ref=e345]
+                - text: 调用图片模型生成封面/图文卡片
+              - group [ref=e346]:
+                - generic "高级设置" [ref=e347]
+              - button "开始 AI 生成" [active] [ref=e348] [cursor=pointer]
+          - generic [ref=e349]:
+            - generic [ref=e350]:
+              - heading "生成结果" [level=2] [ref=e351]
+              - generic [ref=e444]: 已完成
+            - generic [ref=e352]:
+              - article [ref=e445]:
+                - img "封面" [ref=e446]
+                - generic [ref=e447]:
+                  - generic [ref=e448]: 小红书
+                  - generic [ref=e449]: 风险 低
+                  - heading "换个场景看舒缓修护精华液，比硬推更容易种草" [level=3] [ref=e450]
+                  - paragraph [ref=e451]: 最近在整理护肤品清单，这款舒缓修护精华液比较适合敏感肌、熬夜上班族、换季护肤人群。 我会先看三个点：敏感肌友好、清爽不黏腻、舒缓泛红。目前参考价格 129 元 / 30ml，如果你也在找同类产品，可以先从使用场景和肤感/手感这类真实体验判断。 小建议：发布前保留原图对比，避免图片把产品细节改得太夸张。
+                  - generic [ref=e452]:
+                    - generic [ref=e453]: "#护肤品"
+                    - generic [ref=e454]: "#真实测评"
+                    - generic [ref=e455]: "#种草笔记"
+                    - generic [ref=e456]: "#通勤好物"
+              - article [ref=e457]:
+                - img "封面" [ref=e458]
+                - generic [ref=e459]:
+                  - generic [ref=e460]: 小红书
+                  - generic [ref=e461]: 风险 低
+                  - heading "换个场景看舒缓修护精华液，比硬推更容易种草" [level=3] [ref=e462]
+                  - paragraph [ref=e463]: 最近在整理护肤品清单，这款舒缓修护精华液比较适合敏感肌、熬夜上班族、换季护肤人群。 我会先看三个点：敏感肌友好、清爽不黏腻、舒缓泛红。目前参考价格 129 元 / 30ml，如果你也在找同类产品，可以先从使用场景和肤感/手感这类真实体验判断。 小建议：发布前保留原图对比，避免图片把产品细节改得太夸张。
+                  - generic [ref=e464]:
+                    - generic [ref=e465]: "#护肤品"
+                    - generic [ref=e466]: "#真实测评"
+                    - generic [ref=e467]: "#种草笔记"
+                    - generic [ref=e468]: "#通勤好物"
+              - article [ref=e469]:
+                - img "封面" [ref=e470]
+                - generic [ref=e471]:
+                  - generic [ref=e472]: 抖音
+                  - generic [ref=e473]: 风险 低
+                  - heading "舒缓修护精华液适合谁？3 个场景说清楚" [level=3] [ref=e474]
+                  - paragraph [ref=e475]: 如果你正在找一款护肤品，先看这 3 点：敏感肌友好、清爽不黏腻、舒缓泛红。适合敏感肌、熬夜上班族、换季护肤人群，参考价格 129 元 / 30ml。结尾引导用户根据场景选择，避免夸张承诺。
+                  - generic [ref=e476]:
+                    - generic [ref=e477]: "#护肤品"
+                    - generic [ref=e478]: "#好物测评"
+                    - generic [ref=e479]: "#产品推荐"
+                    - generic [ref=e480]: "#真实测评"
+              - article [ref=e481]:
+                - img "封面" [ref=e482]
+                - generic [ref=e483]:
+                  - generic [ref=e484]: 快手
+                  - generic [ref=e485]: 风险 低
+                  - heading "舒缓修护精华液，日常用着顺手才是真的" [level=3] [ref=e486]
+                  - paragraph [ref=e487]: 这款舒缓修护精华液不是靠夸张包装，主要看中敏感肌友好、清爽不黏腻、舒缓泛红。日常用起来省心，适合敏感肌、熬夜上班族、换季护肤人群。参考价格 129 元 / 30ml，发布前建议再核对库存和活动价。
+                  - generic [ref=e488]:
+                    - generic [ref=e489]: "#护肤品"
+                    - generic [ref=e490]: "#实用好物"
+                    - generic [ref=e491]: "#真实分享"
+              - article [ref=e492]:
+                - img "封面" [ref=e493]
+                - generic [ref=e494]:
+                  - generic [ref=e495]: 视频号
+                  - generic [ref=e496]: 风险 低
+                  - heading "LumiCare 舒缓修护精华液产品介绍" [level=3] [ref=e497]
+                  - paragraph [ref=e498]: 舒缓修护精华液面向敏感肌、熬夜上班族、换季护肤人群，核心特点是敏感肌友好、清爽不黏腻、舒缓泛红。我们建议结合真实使用场景了解产品，发布前可咨询客服确认规格、库存和活动信息。
+                  - generic [ref=e499]:
+                    - generic [ref=e500]: "#LumiCare"
+                    - generic [ref=e501]: "#护肤品"
+                    - generic [ref=e502]: "#产品介绍"
+              - article [ref=e503]:
+                - img "封面" [ref=e504]
+                - generic [ref=e505]:
+                  - generic [ref=e506]: 小红书
+                  - generic [ref=e507]: 风险 低
+                  - heading "换季脸不稳定？这瓶精华让我安心很多" [level=3] [ref=e508]
+                  - paragraph [ref=e509]: 最近换季脸颊容易泛红，我更喜欢这种轻薄、不黏腻的修护精华。早上上妆前用也不会搓泥，晚上叠加面霜，第二天皮肤状态更稳。适合想做日常屏障护理的人，先小范围试用更稳妥。
+                  - generic [ref=e510]:
+                    - generic [ref=e511]: "#敏感肌护理"
+                    - generic [ref=e512]: "#换季护肤"
+                    - generic [ref=e513]: "#通勤护肤"
+                    - generic [ref=e514]: "#精华液推荐"
+  - status: 已生成 1 个平台内容包

@@ -1,0 +1,256 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]: A
+        - generic [ref=e6]:
+          - strong [ref=e7]: Auto Social Studio
+          - text: 企业内容发布台
+      - navigation "主导航" [ref=e8]:
+        - button "⌁ 今日工作台" [ref=e9] [cursor=pointer]:
+          - generic [ref=e10]: ⌁
+          - generic [ref=e11]: 今日工作台
+        - button "▣ 产品素材库" [ref=e12] [cursor=pointer]:
+          - generic [ref=e13]: ▣
+          - generic [ref=e14]: 产品素材库
+        - button "✎ 内容提示词库" [ref=e15] [cursor=pointer]:
+          - generic [ref=e16]: ✎
+          - generic [ref=e17]: 内容提示词库
+        - button "✦ AI 生成中心" [ref=e18] [cursor=pointer]:
+          - generic [ref=e19]: ✦
+          - generic [ref=e20]: AI 生成中心
+        - button "✓ 审核队列 2" [ref=e21] [cursor=pointer]:
+          - generic [ref=e22]: ✓
+          - generic [ref=e23]: 审核队列
+          - emphasis [ref=e24]: "2"
+        - button "↗ 发布中心" [ref=e25] [cursor=pointer]:
+          - generic [ref=e26]: ↗
+          - generic [ref=e27]: 发布中心
+        - button "∿ 数据看板" [ref=e28] [cursor=pointer]:
+          - generic [ref=e29]: ∿
+          - generic [ref=e30]: 数据看板
+        - button "⚙ 系统设置" [ref=e31] [cursor=pointer]:
+          - generic [ref=e32]: ⚙
+          - generic [ref=e33]: 系统设置
+      - generic [ref=e34]:
+        - heading "套餐与用量" [level=3] [ref=e35]
+        - generic [ref=e37]:
+          - generic [ref=e38]: AI 生成点数
+          - generic [ref=e39]: 12,450 / 30,000
+        - generic [ref=e43]:
+          - generic [ref=e44]: 本月发布数
+          - generic [ref=e45]: 320 / 1,000
+        - generic [ref=e49]:
+          - generic [ref=e50]: 存储空间
+          - generic [ref=e51]: 238 / 1,024 GB
+        - button "查看详情" [ref=e54] [cursor=pointer]
+    - main [ref=e55]:
+      - generic [ref=e56]:
+        - combobox "选择团队" [ref=e59]:
+          - option "品牌运营部" [selected]
+        - generic [ref=e60]:
+          - button "铃 12" [ref=e61] [cursor=pointer]:
+            - text: 铃
+            - generic [ref=e62]: "12"
+          - button "?" [ref=e63] [cursor=pointer]
+          - button "⚙" [ref=e64] [cursor=pointer]
+          - generic [ref=e65]:
+            - generic [ref=e66]: 张
+            - generic [ref=e67]:
+              - strong [ref=e68]: 张晓安
+              - generic [ref=e69]: 运营专员
+      - generic [ref=e70]:
+        - generic [ref=e71]:
+          - generic [ref=e72]:
+            - heading "今日工作台" [level=1] [ref=e73]
+            - paragraph [ref=e74]: 从产品素材、发布前提示词、AI 生成、审核到发布任务的全流程工作台。
+          - generic [ref=e75]:
+            - textbox [ref=e76]: 2026-05-04
+            - button "进入生成中心" [ref=e77] [cursor=pointer]
+        - generic [ref=e78]:
+          - generic [ref=e79]: 内容生产流程
+          - generic [ref=e80]:
+            - generic [ref=e81]: "1"
+            - strong [ref=e82]: 素材入库
+            - generic [ref=e83]: 产品图保存在本地文件夹
+          - generic [ref=e85]:
+            - generic [ref=e86]: "2"
+            - strong [ref=e87]: 提示词生成
+            - generic [ref=e88]: 平台画像参与生成
+          - generic [ref=e90]:
+            - generic [ref=e91]: "3"
+            - strong [ref=e92]: 审核确认
+            - generic [ref=e93]: 通过后可发布
+          - generic [ref=e95]:
+            - generic [ref=e96]: "4"
+            - strong [ref=e97]: 发布任务
+            - generic [ref=e98]: 生成后自动进入发布中心
+        - generic [ref=e99]:
+          - generic [ref=e100]:
+            - generic [ref=e101]:
+              - heading "产品素材库" [level=2] [ref=e102]
+              - button "全部产品" [ref=e103] [cursor=pointer]
+            - generic [ref=e104]:
+              - combobox [ref=e105]:
+                - option "全部分类" [selected]
+                - option "风衣"
+              - searchbox "搜索产品名称" [ref=e106]
+            - button "斯凯奇风衣 斯凯奇风衣 风衣 · 素材 1 个 在售" [ref=e108] [cursor=pointer]:
+              - img "斯凯奇风衣" [ref=e109]
+              - generic [ref=e110]:
+                - strong [ref=e111]: 斯凯奇风衣
+                - generic [ref=e112]: 风衣 · 素材 1 个
+              - emphasis [ref=e113]: 在售
+            - button "新增产品和上传图片" [ref=e114] [cursor=pointer]
+          - generic [ref=e115]:
+            - generic [ref=e116]:
+              - heading "AI 生成中心" [level=2] [ref=e117]
+              - button "生成记录" [ref=e118] [cursor=pointer]
+            - generic [ref=e120]:
+              - generic [ref=e121]:
+                - text: 已选产品：
+                - strong [ref=e122]: 斯凯奇风衣
+                - button "更换产品" [ref=e123] [cursor=pointer]
+              - generic [ref=e124]:
+                - generic [ref=e125]: 发布平台
+                - generic [ref=e126]:
+                  - generic [ref=e127]:
+                    - checkbox "小红书" [checked] [ref=e128]
+                    - text: 小红书
+                  - generic [ref=e129]:
+                    - checkbox "抖音" [checked] [ref=e130]
+                    - text: 抖音
+                  - generic [ref=e131]:
+                    - checkbox "快手" [checked] [ref=e132]
+                    - text: 快手
+                  - generic [ref=e133]:
+                    - checkbox "视频号" [checked] [ref=e134]
+                    - text: 视频号
+                  - generic [ref=e135]:
+                    - checkbox "Bilibili" [checked] [ref=e136]
+                    - text: Bilibili
+                  - generic [ref=e137]:
+                    - checkbox "TikTok" [checked] [ref=e138]
+                    - text: TikTok
+                  - generic [ref=e139]:
+                    - checkbox "百家号" [checked] [ref=e140]
+                    - text: 百家号
+                  - generic [ref=e141]:
+                    - checkbox "今日头条" [checked] [ref=e142]
+                    - text: 今日头条
+              - generic [ref=e143]: 生成内容会自动进入发布中心，状态为“待审核”；审核通过后会转为“待发布”或“等待登录”。
+              - button "开始 AI 生成" [ref=e144] [cursor=pointer]
+              - generic [ref=e145]: 文案优先 DeepSeek；图片使用系统设置中的 ChatGPT Image 2 / GPT Image 模型。
+          - generic [ref=e146]:
+            - generic [ref=e147]:
+              - heading "多平台预览" [level=2] [ref=e148]
+              - generic [ref=e149]:
+                - text: 版本
+                - combobox [ref=e150]:
+                  - option "最新" [selected]
+            - generic [ref=e151]:
+              - button "小红书" [ref=e152] [cursor=pointer]
+              - button "抖音" [ref=e153] [cursor=pointer]
+              - button "快手" [ref=e154] [cursor=pointer]
+              - button "视频号" [ref=e155] [cursor=pointer]
+            - generic [ref=e156]:
+              - generic [ref=e157]:
+                - img "封面预览" [ref=e159]
+                - heading "换个场景看斯凯奇风衣，比硬推更容易种草" [level=3] [ref=e160]
+                - paragraph [ref=e161]: 最近在整理风衣清单，这款斯凯奇风衣比较适合通勤族。 我会先看三个点：防风。目前参考价格 888，如果你也在找同类产品，可以先从使用场景和真实体验判断。 发布前提示：客户可在这里输入...
+                - generic [ref=e162]:
+                  - generic [ref=e163]: "#风衣"
+                  - generic [ref=e164]: "#真实测评"
+                  - generic [ref=e165]: "#种草笔记"
+                  - generic [ref=e166]: "#通勤好物"
+              - generic [ref=e167]:
+                - generic [ref=e168]: 风险：低
+                - generic [ref=e169]: 标题
+                - textbox [ref=e170]: 换个场景看斯凯奇风衣，比硬推更容易种草
+                - generic [ref=e171]: 正文
+                - textbox [ref=e172]: 最近在整理风衣清单，这款斯凯奇风衣比较适合通勤族。 我会先看三个点：防风。目前参考价格 888，如果你也在找同类产品，可以先从使用场景和真实体验判断。 发布前提示：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；用户画像：女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。；内容风格：种草笔记、清单、测评、场景化标题。；标题规则：疑问句、强共鸣、生活场景，控制夸张词。；发布建议：保留真实试用感，图片要清爽，正文分段短。；客户提示：强调真实使用体验、图片质感和使用前后场景，不要像硬广。
+                - generic [ref=e173]: 话题
+                - textbox [ref=e174]: 风衣，真实测评，种草笔记，通勤好物
+                - generic [ref=e175]: 提示词上下文：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；用户画像：女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。；内容风格：种草笔记、清单、测评、场景化标题。；标题规则：疑问句、强共鸣、生活场景，控制夸张词。；发布建议：保留真实试用感，图片要清爽，正文分段短。；客户提示：强调真实使用体验、图片质感和使用前后场景，不要像硬广。；核心卖点：防风；目标人群：通勤族；平台用户画像：女性用户、生活方式用户、消费决策前主动搜索的人群，重视真实体验和避坑建议。；平台风格：种草笔记、清单、测评、场景化标题。；客户提示：客户可在这里输入本次活动特别想强调的关键词、优惠、禁区或语气偏好。；平台补充：强调真实使用体验、图片质感和使用前后场景，不要像硬广。
+                - generic [ref=e176]: 模型接口超时，已使用本地模板兜底。
+                - generic [ref=e177]: 模型接口超时，已使用本地模板兜底。
+                - generic [ref=e178]:
+                  - button "保存草稿" [ref=e179] [cursor=pointer]
+                  - button "查看审核队列" [ref=e180] [cursor=pointer]
+        - generic [ref=e181]:
+          - generic [ref=e182]:
+            - generic [ref=e183]:
+              - heading "审核队列" [level=2] [ref=e184]
+              - button "查看全部" [ref=e185] [cursor=pointer]
+            - table [ref=e187]:
+              - rowgroup [ref=e188]:
+                - row "内容标题 平台 提交人 优先级" [ref=e189]:
+                  - columnheader "内容标题" [ref=e190]
+                  - columnheader "平台" [ref=e191]
+                  - columnheader "提交人" [ref=e192]
+                  - columnheader "优先级" [ref=e193]
+              - rowgroup [ref=e194]:
+                - row "斯凯奇风衣适合谁？3 个场景说清楚 抖音 张晓安 中" [ref=e195]:
+                  - cell "斯凯奇风衣适合谁？3 个场景说清楚" [ref=e196]
+                  - cell "抖音" [ref=e197]:
+                    - generic [ref=e198]: 抖音
+                  - cell "张晓安" [ref=e199]
+                  - cell "中" [ref=e200]:
+                    - generic [ref=e201]: 中
+                - row "换个场景看斯凯奇风衣，比硬推更容易种草 小红书 张晓安 中" [ref=e202]:
+                  - cell "换个场景看斯凯奇风衣，比硬推更容易种草" [ref=e203]
+                  - cell "小红书" [ref=e204]:
+                    - generic [ref=e205]: 小红书
+                  - cell "张晓安" [ref=e206]
+                  - cell "中" [ref=e207]:
+                    - generic [ref=e208]: 中
+                - row "斯凯奇风衣适合谁？3 个场景说清楚 抖音 张晓安 中" [ref=e209]:
+                  - cell "斯凯奇风衣适合谁？3 个场景说清楚" [ref=e210]
+                  - cell "抖音" [ref=e211]:
+                    - generic [ref=e212]: 抖音
+                  - cell "张晓安" [ref=e213]
+                  - cell "中" [ref=e214]:
+                    - generic [ref=e215]: 中
+                - row "换个场景看斯凯奇风衣，比硬推更容易种草 小红书 张晓安 中" [ref=e216]:
+                  - cell "换个场景看斯凯奇风衣，比硬推更容易种草" [ref=e217]
+                  - cell "小红书" [ref=e218]:
+                    - generic [ref=e219]: 小红书
+                  - cell "张晓安" [ref=e220]
+                  - cell "中" [ref=e221]:
+                    - generic [ref=e222]: 中
+          - generic [ref=e223]:
+            - generic [ref=e224]:
+              - heading "发布任务状态" [level=2] [ref=e225]
+              - button "查看全部" [ref=e226] [cursor=pointer]
+            - table [ref=e228]:
+              - rowgroup [ref=e229]:
+                - row "任务名称 来源 状态 进度" [ref=e230]:
+                  - columnheader "任务名称" [ref=e231]
+                  - columnheader "来源" [ref=e232]
+                  - columnheader "状态" [ref=e233]
+                  - columnheader "进度" [ref=e234]
+              - rowgroup
+          - generic [ref=e235]:
+            - generic [ref=e236]:
+              - heading "数据看板" [level=2] [ref=e237]
+              - button "进入数据看板" [ref=e238] [cursor=pointer]
+            - generic [ref=e239]:
+              - generic [ref=e240]:
+                - generic [ref=e241]:
+                  - text: 曝光量
+                  - strong [ref=e242]: "0"
+                  - text: +14.6%
+                - generic [ref=e243]:
+                  - text: 互动量
+                  - strong [ref=e244]: "0"
+                  - text: +8.3%
+                - generic [ref=e245]:
+                  - text: 点击量
+                  - strong [ref=e246]: "0"
+                  - text: +12.1%
+                - generic [ref=e247]:
+                  - text: 转化率
+                  - strong [ref=e248]: 0%
+                  - text: +0.35%
+              - img "数据趋势" [ref=e249]
+  - status

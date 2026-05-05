@@ -1,0 +1,6 @@
+node_modules/
+data/secrets.local.json
+data/generated-assets/
+*.log
+.DS_Store
+
